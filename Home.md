@@ -17,8 +17,8 @@
   - [프로젝트 .xml](./프로젝트-구현#프로젝트-.xml)
 
 # Docs
-  - Class
-  - Function
+  - [Class](./Docs#Class)
+  - [Function](./Docs#Function)
 
 # 프로젝트 수정
   - 버전관리이력
