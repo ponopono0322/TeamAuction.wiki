@@ -1,7 +1,7 @@
 ## Class
 ### GameAccountInfo
 #### 정의
-_액티비티 간 전송 방식인 Intent에 객체를 넣어 전송하기 위해 만든 클래스_
+액티비티 간 전송 방식인 Intent에 객체를 넣어 전송하기 위해 만든 클래스
 #### 선언
 `GameAccountInfo()`
 #### 인스턴스
