@@ -6,10 +6,10 @@
 `GameAccountInfo()`
 #### 3. 인스턴스
 ```java
-private String gameName;
-private String characterName;
-private String gamePublisherID;
-private String gamePublisherPW;
+private String gameName;       // 게임 이름
+private String characterName;  // 게임 캐릭터 이름
+private String gamePublisherID;// 게임 계정 아이디
+private String gamePublisherPW;// 게임 계정 비밀번호
 ```
 
 ## Function
