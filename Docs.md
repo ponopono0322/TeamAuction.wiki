@@ -11,5 +11,16 @@ private String characterName;  // 게임 캐릭터 이름
 private String gamePublisherID;// 게임 계정 아이디
 private String gamePublisherPW;// 게임 계정 비밀번호
 ```
+#### 4. 메소드
+```java
+setGameName(gameName)
+setCharacterName(characterName)
+setGamePublisherID(setGamePublisherID)
+setGamePublisherPW(gamePublisherPW)
+getGameName()
+getCharacterName()
+getGamePublisherID()
+getGamePublisherPW()
+```
 
 ## Function
