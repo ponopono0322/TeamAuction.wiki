@@ -1,4 +1,4 @@
 ## .java
-[1. StartActivity](#2.-LoginActivity)
+[1. StartActivity](#1.-StartActivity.class)
 2. LoginActivity
 ## .xml
