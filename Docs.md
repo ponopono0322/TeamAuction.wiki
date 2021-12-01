@@ -12,8 +12,8 @@ private String gamePublisherID;// 게임 계정 아이디
 private String gamePublisherPW;// 게임 계정 비밀번호
 ```
 #### 4. 메소드
-```java
-setGameName(gameName)
+`
+[setGameName(gameName)](#/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L15)
 setCharacterName(characterName)
 setGamePublisherID(setGamePublisherID)
 setGamePublisherPW(gamePublisherPW)
