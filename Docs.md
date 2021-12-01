@@ -13,7 +13,7 @@ private String gamePublisherPW;// 게임 계정 비밀번호
 ```
 #### 4. 메소드
 `
-[setGameName(gameName)](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L15)
+[setGameName(gameName)](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L15)`
 setCharacterName(characterName)
 setGamePublisherID(setGamePublisherID)
 setGamePublisherPW(gamePublisherPW)
