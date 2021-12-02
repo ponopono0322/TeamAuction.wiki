@@ -28,7 +28,7 @@ private String gamePublisherPW;// 게임 계정 비밀번호
 ### SimpleTextAdapter
 * 정의
 
-  리사이클러 뷰 정의를 위한 클래스
+  `리사이클러 뷰 정의를 위한 클래스`
 * 선언
 
   [`SimpleTextAdapter(ArrayList<RecyclerItem> list)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L100)
