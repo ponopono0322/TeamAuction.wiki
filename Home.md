@@ -17,7 +17,7 @@
   - [프로젝트 .xml](./프로젝트-구현#프로젝트-.xml)
 
 # Docs
-  - [Class](./Docs#Class)
+  - [Class](./Docs#Class)
   - [Function](./Docs#Function)
 
 # 프로젝트 수정
