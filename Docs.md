@@ -8,7 +8,7 @@
 
   [`GameAccountInfo()`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L11)
 
-* 인스턴스
+* 변수
 ```java
 private String gameName;       // 게임 이름
 private String characterName;  // 게임 캐릭터 이름
@@ -32,14 +32,14 @@ private String gamePublisherPW;// 게임 계정 비밀번호
 * 선언
 
   [`SimpleTextAdapter(ArrayList<RecyclerItem> list)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L100)
-* 인스턴스
+* 변수
 ```java
-    private ArrayList<RecyclerItem> mData = null;
-    // 리스너 객체 참조를 저장하는 변수
-    private OnItemClickListener mListener = null;
-    // 체크박스 하나만 고르게 하는 것들
-    private static CheckBox lastChecked = null;
-    protected static int lastCheckedPos = 0;
+private ArrayList<RecyclerItem> mData = null;
+// 리스너 객체 참조를 저장하는 변수
+private OnItemClickListener mListener = null;
+// 체크박스 하나만 고르게 하는 것들
+private static CheckBox lastChecked = null;
+protected static int lastCheckedPos = 0;
 ```
 * 메소드
 
