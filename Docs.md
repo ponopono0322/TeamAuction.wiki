@@ -50,13 +50,13 @@ protected static int lastCheckedPos = 0;
 * 정의
 
   `리사이클러뷰에서 사용되는 체크박스 집합`
-* type
+* Object type
 
   `CheckBox`
 ### lastCheckedPos
 * 정의
 
   `리사이클러뷰에서 사용되는 선택 위치. 사용자가 마지막으로 선택한 항목의 위치.`
-* type
+* Object type
 
   `int`
