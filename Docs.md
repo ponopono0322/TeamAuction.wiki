@@ -2,7 +2,7 @@
 ### GameAccountInfo
 * 정의
 
-  액티비티 간 전송 방식인 Intent에 객체를 넣어 전송하기 위해 만든 클래스
+  `액티비티 간 전송 방식인 Intent에 객체를 넣어 전송하기 위한 클래스`
 
 * 선언
 
@@ -49,14 +49,14 @@ protected static int lastCheckedPos = 0;
 ### lastChecked
 * 정의
 
-  리사이클러뷰에서 사용되는 체크박스 집합
+  `리사이클러뷰에서 사용되는 체크박스 집합`
 * type
 
-  CheckBox
+  `CheckBox`
 ### lastCheckedPos
 * 정의
 
-  리사이클러뷰에서 사용되는 선택 위치. 사용자가 마지막으로 선택한 항목의 위치.
+  `리사이클러뷰에서 사용되는 선택 위치. 사용자가 마지막으로 선택한 항목의 위치.`
 * type
 
-  int
+  `int`
