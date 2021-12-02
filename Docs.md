@@ -75,6 +75,7 @@ ImageButton deleteBox;
 * 정의
 
   `리사이클러뷰에서 사용되는 체크박스 집합`
+
 * Object type
 
   `CheckBox`
