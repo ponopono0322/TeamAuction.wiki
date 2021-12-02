@@ -1,8 +1,10 @@
 ## Class
 ### GameAccountInfo
 1. 정의
+
 액티비티 간 전송 방식인 Intent에 객체를 넣어 전송하기 위해 만든 클래스
 2. 선언
+
 [`GameAccountInfo()`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L11)
 3. 인스턴스
 ```java
