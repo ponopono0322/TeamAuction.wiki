@@ -1,17 +1,17 @@
 ## Class
 ### GameAccountInfo
-* 1. 정의
+1. 정의
 액티비티 간 전송 방식인 Intent에 객체를 넣어 전송하기 위해 만든 클래스
-* 2. 선언
+2. 선언
 [`GameAccountInfo()`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L11)
-* 3. 인스턴스
+3. 인스턴스
 ```java
 private String gameName;       // 게임 이름
 private String characterName;  // 게임 캐릭터 이름
 private String gamePublisherID;// 게임 계정 아이디
 private String gamePublisherPW;// 게임 계정 비밀번호
 ```
-* 4. 메소드
+4. 메소드
 [`setGameName(gameName)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L15)
 [`setCharacterName(characterName)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L18)
 [`setGamePublisherID(setGamePublisherID)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L21)
