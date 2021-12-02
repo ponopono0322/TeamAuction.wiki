@@ -45,6 +45,9 @@ protected static int lastCheckedPos = 0;
 
   [`setOnItemClickListener(OnItemClickListener listener)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L42)
 [`onBindViewHolder(SimpleTextAdapter.ViewHolder holder, int position)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L118)
+[`getItemCount()`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L130)
+[`BoxChanger(SimpleTextAdapter.ViewHolder holder, int position)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L134)
+[`removeAt(int position)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L168)
 ## Function
 
 ## Static Variables
