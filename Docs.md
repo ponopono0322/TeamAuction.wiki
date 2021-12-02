@@ -67,7 +67,7 @@ ImageButton deleteBox;
 ```
 * 메소드
 
-  [`None`]
+  `None`
 ## Function
 
 ## Static Variables
