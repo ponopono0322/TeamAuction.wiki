@@ -52,11 +52,11 @@ protected static int lastCheckedPos = 0;
 ### ViewHolder
 * 정의
 
-  [`SimpleTextAdapter 클래스 아래 정의된 리사이클러 뷰 홀더`]
+  `SimpleTextAdapter 클래스 아래 정의된 리사이클러 뷰 홀더`
 
 * 선언
 
-  [`ViewHolder()`]
+  [`ViewHolder(View itemView)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L53)
 
 * 변수
 
@@ -66,6 +66,7 @@ CheckBox checkBox;
 ImageButton deleteBox;
 ```
 * 메소드
+
   [`None`]
 ## Function
 
