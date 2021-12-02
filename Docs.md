@@ -42,6 +42,7 @@ private static CheckBox lastChecked = null;
 protected static int lastCheckedPos = 0;
 ```
 * 메소드
+[`setOnItemClickListener(OnItemClickListener listener)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L42)
 
 ## Function
 
