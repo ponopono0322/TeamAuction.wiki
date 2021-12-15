@@ -76,6 +76,39 @@ ImageButton deleteBox;
 * 메소드
 
   `None`
+
+### PHPRequest
+* 정의
+
+  `php 통신을 위해 HashMap을 만드는 클래스. 혹은 엑티비티간에 intent 객체 전송을 위한 클래스.`
+
+* 선언
+
+  [`PHPRequest(url, listener)`]()
+[`PHPRequest(url, userID, listener)`]()
+[`PHPRequest(url, userID, userPW, listener)`]()
+[`PHPRequest(url, gameName, userID, userPW, listener)`]()
+[`PHPRequest(url, userName, userPhone, userEmail, userID, userPassword, listener)`]()
+[`PHPRequest(url, userID, userPW, gameName, gameID, gamePW, userCh, listener)`]()
+
+* 변수
+```java
+private Map<String, String> map;
+```
+* 메소드
+  [`getParams`]()
+
+
+
+
+
+
+
+
+
+
+
+
 ## Function
 
 ## Static Variables
