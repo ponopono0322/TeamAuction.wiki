@@ -109,7 +109,25 @@ private Map<String, String> map;
 
 
 
+
 ## Function
+
+### MainStartActivity
+* 정의
+
+  `앱 시작시 첫 화면. 로그인과 회원가입을 선택할 수 있다`
+
+* 변수
+```java
+Button goLoginButton = findViewById(R.id.go_login);
+Button goSignupButton = findViewById(R.id.go_signup);
+```
+
+* 기능
+```java
+@Override
+public void onClick(View view) { // code... };
+```
 
 ## Static Variables
 ### lastChecked
