@@ -13,8 +13,8 @@ TeamAuction wiki
   - 프로젝트 Sudo code
 
 # Project Files
-  - [.java files](./Project-Files#.java-files)
-  - [.xml files](./Project-Files#.xml-files)
+  - [Java Files](./Project-Files#Java-Files)
+  - [Xml Files](./Project-Files#Xml-Files)
 
 # Docs
   - [Class](./Docs#Class)
