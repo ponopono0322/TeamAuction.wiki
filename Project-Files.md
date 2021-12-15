@@ -1,17 +1,17 @@
 ## Java Files
-### 1. [StartActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/StartActivity.java)
+### 1. [MainStartActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/StartActivity.java)
 
   `앱 실행시 첫화면. 회원로그인 혹은 회원가입 페이지로 이동할 수 있게 해주는 엑티비티`
 
-### 2. [LoginActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/LoginActivity.java)
+### 2. [MainLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/LoginActivity.java)
 
   `회원 로그인화면 엑티비티`
 
-### 3. [SignupActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SignupActivity.java)
+### 3. [MainSignupActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SignupActivity.java)
 
   `회원가입화면 엑티비티`
 
-### 4. [PasswordActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/PasswordActivity.java)
+### 4. [MainPasswordActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/PasswordActivity.java)
 
   `비밀번호 찾기 엑티비티`
 
@@ -19,15 +19,15 @@
 
   `연동된 계정을 추가, 삭제, 접속, 회원 로그아웃을 담당하는 허브 역할의 엑티비티`
 
-### 6. [AddAccountActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/AddAccountActivity.java)
+### 6. [GameListActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/AddAccountActivity.java)
 
   `연동할 게임 계정을 추가하기 위해 진입하는 첫 화면. 연동 가능한 게임목록 엑티비티`
 
-### 7. [PublisherLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/PublisherLoginActivity.java)
+### 7. [GameLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/PublisherLoginActivity.java)
 
   `연동 가능한 게임사 로그인 엑티비티`
 
-### 8. [CharacterSelectActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/CharacterSelectActivity.java)
+### 8. [GameChActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/CharacterSelectActivity.java)
 
   `게임사 로그인에 성공할 시 나오는 화면. 게임 내 계정 목록이 나오며 선택할 수 있음.`
 
@@ -39,7 +39,7 @@
 
   `리스트뷰 사용시 체크박스 xml을 관리하는 파일`
 
-### 11. [CustomChoiceListViewAdapter](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/CustomChoiceListViewAdapter.java)
+### 11. [ListViewAdapter](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/CustomChoiceListViewAdapter.java)
 
   `리스트뷰 관련 설정 파일`
 
@@ -51,8 +51,29 @@
 
   `리스트뷰 안에 들어갈 항목을 정의하는 클래스`
 
-### 14. [RecyclerItem](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/RecyclerItem.java)
-  `리사이클러뷰 안에 들어갈 항목을 정의하는 클래스`
+### 14. [RecyclerViewAdapter](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/RecyclerItem.java)
+  `리사이클러뷰 관련 설정 파일`
+
+### 15. [RecyclerViewDecoration]()
+  `리사이클러뷰 레이아웃 관련 설정 파일`
+
+### 16. [AuctionScreen]()
+  `경매장 메인화면`
+
+### 17. [BuyingScreen]()
+  `경매장 아이템 구입화면`
+
+### 18. [DeleteScreen]()
+  `경매장 아이템 삭제화면`
+
+### 19. [FixScreen]()
+  `경매장 등록된 아이템 수정화면`
+
+### 20. [SellingItemScreen]()
+  `현재 경매장에 등록된 내 판매 아이템 목록화면`
+
+### 21. [SellingScreen]()
+  `경매장 아이템 판매등록 화면`
 
 ## Xml Files
 
