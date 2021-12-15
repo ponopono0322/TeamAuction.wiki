@@ -105,31 +105,31 @@
   `GameChActivity`의 xml
 
 ### 9. [listview_item](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/layout/listview_item.xml)
-  `listview item의 레아이웃`
+  `listview item`의 레아이웃
 
 ### 10. [recyclerview_item](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/layout/recyclerview_item.xml)
-  `recyclerview item의 레이아웃`
+  `recyclerview item`의 레이아웃
 
 ### 11. [activity_popup]()
-  `PopupActivity의 xml`
+  `PopupActivity`의 xml
 
 ### 12. [screen_auction]()
-  `AuctionScreen의 xml`
+  `AuctionScreen`의 xml
 
 ### 13. [screen_buying]()
-  `BuyingScreen의 xml`
+  `BuyingScreen`의 xml
 
 ### 14. [screen_delete]()
-  `DeleteScreen의 xml`
+  `DeleteScreen`의 xml
 
 ### 15. [screen_fix]()
-  `FixScreen의 xml`
+  `FixScreen`의 xml
 
 ### 16. [screen_item_selling]()
-  `SellingItemScreen의 xml`
+  `SellingItemScreen`의 xml
 
 ### 17. [screen_selling]()
-  `SellingScreen의 xml`
+  `SellingScreen`의 xml
 
 ### 18. [color](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/values/colors.xml)
   `색코드 지정`
