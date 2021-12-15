@@ -1,4 +1,4 @@
-## 프로젝트 .java
+## .java Files
 ### 1. [StartActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/StartActivity.java)
 
   `앱 실행시 첫화면. 회원로그인 혹은 회원가입 페이지로 이동할 수 있게 해주는 엑티비티`
@@ -54,7 +54,7 @@
 ### 14. [RecyclerItem](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/RecyclerItem.java)
   `리사이클러뷰 안에 들어갈 항목을 정의하는 클래스`
 
-## 프로젝트 .xml
+## .xml files
 
 ### 1. [activity_start](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/layout/activity_start.xml)
   `StartActivity`의 xml
