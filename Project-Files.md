@@ -136,3 +136,6 @@
 
 ### 19. [strings](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/values/strings.xml)
   `자주쓰는 문구 지정`
+
+### 20. [network_security_config]()
+  `http 통신 제한 해제 xml`
