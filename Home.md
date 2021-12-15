@@ -1,10 +1,10 @@
 TeamAuction wiki
 
 # HOW TO USE
-  - 깃 브렌치 만드는 법
-  - 브렌치 merge 하는 법
-  - pull reqeust 하는 법
-  - wiki 작성 하는 법
+  - [깃 브렌치 만드는 법](./HOW-TO-USE#깃-브렌치-만드는-법)
+  - [브렌치 merge 하는 법](./HOW-TO-USE#브렌치-merge-하는-법)
+  - [pull reqeust 하는 법](./HOW-TO-USE#pull-reqeust-하는-법)
+  - [wiki 작성하는 법](./HOW-TO-USE#wiki-작성하는-법)
 
 # 프로젝트 설계
   - 프로젝트 요구사항서
