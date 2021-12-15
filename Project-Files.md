@@ -29,7 +29,7 @@
 
 ### 8. [GameChActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/CharacterSelectActivity.java)
 
-  `게임사 로그인에 성공할 시 나오는 화면. 게임 내 계정 목록이 나오며 선택할 수 있음.`
+  `게임사 로그인에 성공할 시 나오는 엑티비티. 게임 내 계정 목록이 나오며 선택할 수 있음.`
 
 ### 9. [PopupActivity](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/PopupActivity.java)
 
@@ -37,11 +37,11 @@
 
 ### 10. [CheckableLinearLayout](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/CheckableLinearLayout.java)
 
-  `리스트뷰 사용시 체크박스 xml을 관리하는 파일`
+  `리스트뷰 사용시 체크박스 xml을 관리하는 클래스`
 
 ### 11. [ListViewAdapter](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/CustomChoiceListViewAdapter.java)
 
-  `리스트뷰 관련 설정 파일`
+  `리스트뷰 관련 설정 클래스`
 
 ### 12. [GameAccountInfo](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java)
 
@@ -52,54 +52,57 @@
   `리스트뷰 안에 들어갈 항목을 정의하는 클래스`
 
 ### 14. [RecyclerViewAdapter](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/RecyclerItem.java)
-  `리사이클러뷰 관련 설정 파일`
+  `리사이클러뷰 관련 설정 클래스`
 
 ### 15. [RecyclerViewDecoration]()
-  `리사이클러뷰 레이아웃 관련 설정 파일`
+  `리사이클러뷰 레이아웃 관련 설정 클래스`
 
 ### 16. [AuctionScreen]()
-  `경매장 메인화면`
+  `경매장 메인 엑티비티`
 
 ### 17. [BuyingScreen]()
-  `경매장 아이템 구입화면`
+  `경매장 아이템 구입 엑티비티`
 
 ### 18. [DeleteScreen]()
-  `경매장 아이템 삭제화면`
+  `경매장 아이템 삭제 엑티비티`
 
 ### 19. [FixScreen]()
-  `경매장 등록된 아이템 수정화면`
+  `경매장 등록된 아이템 수정 엑티비티`
 
 ### 20. [SellingItemScreen]()
-  `현재 경매장에 등록된 내 판매 아이템 목록화면`
+  `현재 경매장에 등록된 내 판매 아이템 목록 엑티비티`
 
 ### 21. [SellingScreen]()
-  `경매장 아이템 판매등록 화면`
+  `경매장 아이템 판매등록 엑티비티`
+
+### 22. [PHPRequest]()
+  `php 통신 시 전송 해시맵 설정 클래스`
 
 ## Xml Files
 
 ### 1. [activity_start](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/layout/activity_start.xml)
-  `StartActivity`의 xml
+  `MainStartActivity`의 xml
 
 ### 2. [activity_login](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/layout/activity_login.xml)
-  `LoginActivity`의 xml
+  `MainLoginActivity`의 xml
 
 ### 3. [activity_signup](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/layout/activity_signup.xml)
-  `SignupActivity`의 xml
+  `MainSignupActivity`의 xml
 
 ### 4. [activity_password](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/layout/activity_password.xml)
-  `PasswordActivity`의 xml
+  `MainPasswordActivity`의 xml
 
 ### 5. [activity_main](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/layout/activity_main.xml)
   `MainActivity`의 xml
 
 ### 6. [activity_add_account](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/layout/activity_add_account.xml)
-  `AddAccountActivity`의 xml
+  `GameListActivity`의 xml
 
 ### 7. [activity_publisher_login](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/layout/activity_publisher_login.xml)
-  `PublisherLoginActivity`의 xml
+  `GameLoginActivity`의 xml
 
 ### 8. [activity_character_select](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/layout/activity_character_select.xml)
-  `CharacterSelectActivity`의 xml
+  `GameChActivity`의 xml
 
 ### 9. [listview_item](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/layout/listview_item.xml)
   `listview item의 레아이웃`
@@ -107,8 +110,29 @@
 ### 10. [recyclerview_item](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/layout/recyclerview_item.xml)
   `recyclerview item의 레이아웃`
 
-### 11. [color](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/values/colors.xml)
+### 11. [activity_popup]()
+  `PopupActivity의 xml`
+
+### 12. [screen_auction]()
+  `AuctionScreen의 xml`
+
+### 13. [screen_buying]()
+  `BuyingScreen의 xml`
+
+### 14. [screen_delete]()
+  `DeleteScreen의 xml`
+
+### 15. [screen_fix]()
+  `FixScreen의 xml`
+
+### 16. [screen_item_selling]()
+  `SellingItemScreen의 xml`
+
+### 17. [screen_selling]()
+  `SellingScreen의 xml`
+
+### 18. [color](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/values/colors.xml)
   `색코드 지정`
 
-### 12. [strings](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/values/strings.xml)
+### 19. [strings](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/res/values/strings.xml)
   `자주쓰는 문구 지정`
