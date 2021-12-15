@@ -12,9 +12,9 @@ TeamAuction wiki
   - 프로젝트 인터페이스 설계
   - 프로젝트 Sudo code
 
-# 프로젝트 구현
-  - [프로젝트 .java](./프로젝트-구현#프로젝트-.java)
-  - [프로젝트 .xml](./프로젝트-구현#프로젝트-.xml)
+# Project Files
+  - [.java files](./Project-Files#.java-files)
+  - [.xml files](./Project-Files#.xml-files)
 
 # Docs
   - [Class](./Docs#Class)
