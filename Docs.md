@@ -6,10 +6,12 @@
 
 * 선언
 
-  [`GameAccountInfo()`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L11)
+  [`GameAccountInfo()`]()
 
 * 변수
 ```java
+private String LoginID;        // 계정 아이디
+private String LoginPW;        // 계정 비밀번호
 private String gameName;       // 게임 이름
 private String characterName;  // 게임 캐릭터 이름
 private String gamePublisherID;// 게임 계정 아이디
@@ -17,21 +19,27 @@ private String gamePublisherPW;// 게임 계정 비밀번호
 ```
 * 메소드
 
-  [`setGameName(gameName)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L15)
-[`setCharacterName(characterName)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L18)
-[`setGamePublisherID(setGamePublisherID)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L21)
-[`setGamePublisherPW(gamePublisherPW)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L24)
-[`getGameName()`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L28)
-[`getCharacterName()`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L31)
-[`getGamePublisherID()`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L34)
-[`getGamePublisherPW()`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L37)
-### SimpleTextAdapter
+  [`setGameName(gameName)`]()
+[`setCharacterName(characterName)`]()
+[`setGamePublisherID(setGamePublisherID)`]()
+[`setGamePublisherPW(gamePublisherPW)`]()
+[`setLoginID(loginID)`]()
+[`setLoginPW(loginPW)`]()
+[`getGameName()`]()
+[`getCharacterName()`]()
+[`getGamePublisherID()`]()
+[`getGamePublisherPW()`]()
+[`getLoginID()`]()
+[`getLoginPW()`]()
+[`resetData()`]()
+
+### RecyclerViewAdapter
 * 정의
 
   `리사이클러 뷰 정의를 위한 클래스`
 * 선언
 
-  [`SimpleTextAdapter(ArrayList<RecyclerItem> list)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L100)
+  [`RecyclerViewAdapter(ArrayList<ListViewItem> list)`]()
 * 변수
 ```java
 private ArrayList<RecyclerItem> mData = null;
@@ -43,20 +51,20 @@ protected static int lastCheckedPos = 0;
 ```
 * 메소드
 
-  [`setOnItemClickListener(OnItemClickListener listener)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L42)
-[`onBindViewHolder(SimpleTextAdapter.ViewHolder holder, int position)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L118)
-[`getItemCount()`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L130)
-[`BoxChanger(SimpleTextAdapter.ViewHolder holder, int position)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L134)
-[`removeAt(int position)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L168)
+  [`setOnItemClickListener(OnItemClickListener listener)`]()
+[`onBindViewHolder(SimpleTextAdapter.ViewHolder holder, int position)`]()
+[`getItemCount()`]()
+[`BoxChanger(SimpleTextAdapter.ViewHolder holder, int position)`]()
+[`removeAt(int position)`]()
 
 ### ViewHolder
 * 정의
 
-  `SimpleTextAdapter 클래스 아래 정의된 리사이클러 뷰 홀더`
+  `RecyclerViewAdapter 클래스 아래 정의된 리사이클러 뷰 홀더`
 
 * 선언
 
-  [`ViewHolder(View itemView)`](https://github.com/ponopono0322/TeamAuction/blob/105490799570bd3bc5e886079e1601920a797821/app/src/main/java/com/example/teamauction/SimpleTextAdapter.java#L53)
+  [`ViewHolder(View itemView)`]()
 
 * 변수
 
