@@ -6,7 +6,7 @@
 
 * 선언
 
-  [`GameAccountInfo()`]()
+  [`GameAccountInfo()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L17)
 
 * 변수
 ```java
@@ -19,19 +19,19 @@ private String gamePublisherPW;    // 게임 계정 비밀번호
 ```
 * 메소드
 
-  [`setGameName(gameName)`]()
-[`setCharacterName(characterName)`]()
-[`setGamePublisherID(setGamePublisherID)`]()
-[`setGamePublisherPW(gamePublisherPW)`]()
-[`setLoginID(loginID)`]()
-[`setLoginPW(loginPW)`]()
-[`getGameName()`]()
-[`getCharacterName()`]()
-[`getGamePublisherID()`]()
-[`getGamePublisherPW()`]()
-[`getLoginID()`]()
-[`getLoginPW()`]()
-[`resetData()`]()
+  [`setGameName(gameName)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L19)
+[`setCharacterName(characterName)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L22)
+[`setGamePublisherID(setGamePublisherID)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L25)
+[`setGamePublisherPW(gamePublisherPW)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L26)
+[`setLoginID(loginID)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L27)
+[`setLoginPW(loginPW)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L28)
+[`getGameName()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L30)
+[`getCharacterName()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L33)
+[`getGamePublisherID()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L34)
+[`getGamePublisherPW()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L37)
+[`getLoginID()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L40)
+[`getLoginPW()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L41)
+[`resetData()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L43)
 
 ### RecyclerViewAdapter
 * 정의
