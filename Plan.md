@@ -42,5 +42,41 @@ button4.click(){ moveBack(); }                   // 뒤로가기
 
 ### MainSignupActivity
 ```
+Text email, password, pwck, name, phone, id;     // 회원가입시 필요한 항목들(입력필드)
+bool check = false;                              // 아이디검사 했을 때 등록 가능한 아이디라면 true로 변경
+Button button1, button2, button3, button4;       // 아이디검사, 회원가입, 로그인, 뒤로가기 버튼
+button1.click() {                                // 아이디검사 버튼을 눌렀을 때
+  if( id.correct() ) {                           // 아이디가 등록이 가능하면
+    id.fix();                                    // 아이디 입력필드를 수정 불가능하게 바꾸고
+    check = true;                                // 등록 가능한 상태로 변경
+  else {                                         // 어떤 이유로 잘못된 경우는
+    notice();                                    // 경고 알림
+  }
+button2.click() {
+  // 모든 입력필드가 입력받았고, 사용 가능한 아이디라면
+  if( (email, password, pw, pwck, name, phone, id) is good and check is true) {
+    notice();                                    // 정상 등록을 알려주고
+    moveStart();                                 // 첫 화면으로 이동함
+  }
+  // 비밀번호가 일치하지 않으면
+  else if (pw != pwck) {
+    notice();                                    // 잘못됨을 알려주고
+    return;                                      // 다시 입력하게 함
+  }
+  // 아이디를 검증하게 함
+  else if (check is not true) {
+    notice();                                    // 잘못됨을 알려주고
+    return;                                      // 다시 입력하게 함
+  }
+  // 하나라도 부족한 것이 있다면
+  else {
+    notice();                                    // 잘못됨을 알려주고
+    return;                                      // 다시 입력하게 함
+  }
+}
 
+button3.click(){ moveLogin(); }                  // 로그인 화면으로 전환
+button4.click(){ moveBack(); }                   // 이전 화면으로 전환
+
+}
 ```
