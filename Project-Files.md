@@ -89,7 +89,7 @@
   `php 통신 시 전송 해시맵 설정 클래스`
 
 ## Xml Files
-
+파일 이름을 누르면 해당 파일의 코드로 넘어갑니다
 ### 1. [activity_start](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/res/layout/activity_start.xml)
   `MainStartActivity`의 xml
 
