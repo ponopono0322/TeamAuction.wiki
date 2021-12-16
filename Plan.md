@@ -14,17 +14,13 @@
 
 ## Project Algorithm
 ### [MainStartActivity](./Docs#MainStartActivity)
-
-- Sudocode
-
+#### Sudocode
 ```
 Button button1, button2;          // 로그인, 회원가입 버튼
 button1.click(){ moveLogin(); }   // 로그인 화면으로 전환
 button2.click(){ moveSignup(); }  // 회원가입 화면으로 전환
 ```
-
-- Flowchart
-
+#### Flowchart
 ![MainStartActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainStartActivity.png)
 
 
