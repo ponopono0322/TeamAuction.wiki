@@ -25,9 +25,7 @@ button2.click(){ moveSignup(); }  // 회원가입 화면으로 전환
 
 
 ### [MainLoginActivity](./Docs#MainLoginActivity)
-
-- Sudocode
-
+#### Sudocode
 ```
 Button button1, button2, button3, button4;      // 로그인, 회원가입, 비밀번호 찾기, 뒤로가기 버튼
 Text text1, text2;                              // 아이디, 비밀번호 입력필드
@@ -46,15 +44,12 @@ button2.click(){ moveSignup(); }                 // 회원가입 화면으로 �
 button3.click(){ movePassword(); }               // 비밀번호 찾기 화면으로 전환
 button4.click(){ moveBack(); }                   // 뒤로가기
 ```
-
-- Flowchart
-
+#### Flowchart
 ![MainLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainLoginActivity.png)
 
+
 ### [MainSignupActivity](./Docs#MainSignupActivity)
-
-- Sudocode
-
+#### Sudocode
 ```
 Text email, password, pwck, name, phone, id;     // 회원가입시 필요한 항목들(입력필드)
 bool check = false;                              // 아이디검사 했을 때 등록 가능한 아이디라면 true로 변경
@@ -96,15 +91,12 @@ button3.click(){ moveLogin(); }                  // 로그인 화면으로 전�
 button4.click(){ moveBack(); }                   // 이전 화면으로 전환
 
 ```
-
-- Flowchart
-
+#### Flowchart
 ![MainSignupActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainSignupActivity.png)
 
+
 ### [MainPasswordActivity](./Docs#MainPasswordActivity)
-
-- Sudocode
-
+#### Sudocode
 ```
 Button button1, button2;          // 재발급, 뒤로가기 버튼
 Text text1;                       // 이메일 입력필드
@@ -124,14 +116,12 @@ button1.click() {                 // 재발급 버튼을 눌렀을 때
 
 button2.click() { moveBack(); }   // 뒤로가기
 ```
-
-- Flowchart
+#### Flowchart
 `None`
 
+
 ### [MainActivity](./Docs#MainActivity)
-
-- Sudocode
-
+#### Sudocode
 ```
 Button button1, button2, button3;    // 로그인, 계정추가, 뒤로가기 버튼
 Listview view1;                      // 연동된 계정을 보여주는 리스트뷰
@@ -147,15 +137,12 @@ button3.click() {                    // 뒤로가기 버튼을 누르면
   else { stay(); }                   // 그것이 아니라면 현재화면 유지
 }
 ```
-
-- Flowchart
-
+#### Flowchart
 ![MainActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainActivity.png)
 
+
 ### [GameListActivity](./Docs#GameListActivity)
-
-- Sudocode
-
+#### Sudocode
 ```
 Button button1, button2;               // 게임선택, 뒤로가기 버튼
 Listview view1;                        // 연동가능한 게임목록을 보여주는 리스트뷰
@@ -163,15 +150,12 @@ view1.show();                          // 게임목록을 띄워줌
 button1.click() { moveGameLogin(); }   // 게임사 로그인페이지로 이동
 button2.click() { moveBack(); }        // 뒤로가기
 ```
-
-- Flowchart
-
+#### Flowchart
 ![GameListActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameListActivity.png)
 
+
 ### [GameLoginActivity](./Docs#GameLoginActivity)
-
-- Sudocode
-
+#### Sudocode
 ```
 Button button1, button2;                        // 로그인, 회원가입, 비밀번호 찾기, 뒤로가기 버튼
 Text text1, text2;                              // 아이디, 비밀번호 입력필드
@@ -190,15 +174,12 @@ button1.click(){
 
 button2.click(){ moveBack(); }                   // 뒤로가기
 ```
-
-- Flowchart
-
+#### Flowchart
 ![GameLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameLoginActivity.png)
 
+
 ### [GameChActivity](./Docs#GameChActivity)
-
-- Sudocode
-
+#### Sudocode
 ```
 Button button1, button2;            // 캐릭터 선택, 뒤로가기 버튼
 Listview view1;                     // 연동가능한 캐릭터 목록을 보여주는 리스트뷰
@@ -216,7 +197,5 @@ button1.click() {                   // 캐릭터 선택 버튼을 눌렀을 때
 }
 button2.click() { moveBack(); }     // 뒤로가기
 ```
-
-- Flowchart
-
+#### Flowchart
 ![GameChActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameChActivity.png)
