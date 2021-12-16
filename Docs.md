@@ -94,6 +94,7 @@ ImageButton deleteBox;
 private Map<String, String> map;
 ```
 * 메소드
+
   [`getParams`]()
 
 ### CheckableLinearLayout
@@ -136,6 +137,7 @@ ListViewItem listViewItem;
 ```
 
 * 메소드
+
   [`getCount()`]()
 [`getView(int position, View convertView, ViewGroup parent)`]()
 [`getItemId(int position)`]()
@@ -166,6 +168,7 @@ private boolean isSelected; // 선택 부울
 ```
 
 * 메소드
+
   [`setIcon(Drawable icon)`]()
 [`setText(String text)`]()
 [`setMassage(String massage)`]()
@@ -428,6 +431,39 @@ public void onClick(View view) { // code... }
 public void onResponse(String response) { // code... }
 
 ```
+
+### PopupActivity
+* 정의
+
+  `팝업창을 구성하는 엑티비티형 dialog`
+
+* 변수
+```java
+TextView txtText;                   // 어떤 알림인지 알려주기 위한 텍스트 뷰
+Button yes_btn, no_btn;             // 확인, 취소 버튼
+int request_num_yes, request_num_no;// 보내줄 intent 값
+Intent intent;                      // 데이터 가져오기
+```
+
+* 기능
+```java
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+//확인 버튼 클릭
+public void mOnClose(int i) { // code... }
+
+// 바깥레이어 클릭시 안닫히게 하는 함수
+@Override
+public boolean onTouchEvent(MotionEvent event) { // code... }
+
+// 안드로이드 백버튼 막기 함수
+@Override
+public void onBackPressed() { // code... }
+
+```
+
 
 
 ## Static Variables
