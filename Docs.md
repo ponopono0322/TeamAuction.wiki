@@ -1,5 +1,5 @@
 ## Class
-### GameAccountInfo
+### [GameAccountInfo](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java)
 * 정의
 
   `Intent에 객체를 넣어 전송하기 위한 클래스`
@@ -33,7 +33,7 @@ private String gamePublisherPW;    // 게임 계정 비밀번호
 [`getLoginPW()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L41)
 [`resetData()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java#L43)
 
-### RecyclerViewAdapter
+### [RecyclerViewAdapter](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewAdapter.java)
 * 정의
 
   `리사이클러 뷰 정의를 위한 클래스`
@@ -75,7 +75,7 @@ ImageButton deleteBox;
 
   `None`
 
-### PHPRequest
+### [PHPRequest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/PHPRequest.java)
 * 정의
 
   `php 통신을 위해 HashMap을 만드는 클래스. 혹은 엑티비티간에 intent 객체 전송을 위한 클래스`
@@ -117,7 +117,7 @@ private Map<String, String> map;
 [`toggle()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/CheckableLinearLayout.java#L32)
 [`setChecked(boolean checked)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/CheckableLinearLayout.java#L40)
 
-### ListViewAdapter
+### [ListViewAdapter](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java)
 * 정의
 
   `리스트뷰 어뎁터를 정의하는 클래스`
@@ -148,7 +148,7 @@ ListViewItem listViewItem;
 [`addAuctionItem(Drawable icon, String text, String msg, String uninum, String regnum)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java#L138)
 [`performFiltering(CharSequence constraint)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java#L100)
 
-### ListViewItem
+### [ListViewItem](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java)
 * 정의
 
   `리스트뷰 안에 들어가는 항목들을 정의하는 클래스`
@@ -182,7 +182,7 @@ private boolean isSelected; // 선택 부울
 [`getRegnumber()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L36)
 [`getSelected()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L37)
 
-### RecyclerViewDecoration
+### [RecyclerViewDecoration](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewDecoration.java)
 * 정의
 
   `리사이클러뷰 간격에 관련된 클래스`
@@ -480,6 +480,100 @@ public boolean onTouchEvent(MotionEvent event) { // code... }
 public void onBackPressed() { // code... }
 
 ```
+
+### [AuctionScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/AuctionScreen.java)
+* 정의
+
+  `Document is not ready`
+
+* 변수
+```java
+// code
+```
+
+* 기능
+```java
+// code
+```
+
+### [BuyingScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/BuyingScreen.java)
+* 정의
+
+  `Document is not ready`
+
+* 변수
+```java
+// code
+```
+
+* 기능
+```java
+// code
+```
+
+### [DeleteScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/DeleteScreen.java)
+* 정의
+
+  `Document is not ready`
+
+* 변수
+```java
+// code
+```
+
+* 기능
+```java
+// code
+```
+
+### [FixScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/FixScreen.java)
+* 정의
+
+  `Document is not ready`
+
+* 변수
+```java
+// code
+```
+
+* 기능
+```java
+// code
+```
+
+### [SellingItemScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/SellingItemScreen.java)
+* 정의
+
+  `Document is not ready`
+
+* 변수
+```java
+// code
+```
+
+* 기능
+```java
+// code
+```
+
+### [SellingScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/SellingScreen.java)
+* 정의
+
+  `Document is not ready`
+
+* 변수
+```java
+// code
+```
+
+* 기능
+```java
+// code
+```
+
+
+
+
 
 
 
