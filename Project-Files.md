@@ -1,41 +1,42 @@
 ## Java Files
+파일 이름을 누르면 해당 파일의 문서로 이동합니다
 ### 1. [MainStartActivity](./Docs#MainStartActivity)
-  `https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/MainStartActivity.java`
+  
   `앱 실행시 첫화면. 회원로그인 혹은 회원가입 페이지로 이동할 수 있게 해주는 엑티비티`
 
-### 2. [MainLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/MainStartActivity.java)
+### 2. [MainLoginActivity](./Docs#MainLoginActivity)
 
   `회원 로그인화면 엑티비티`
 
-### 3. [MainSignupActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/MainSignupActivity.java)
+### 3. [MainSignupActivity](./Docs#MainSignupActivity)
 
   `회원가입화면 엑티비티`
 
-### 4. [MainPasswordActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/MainPasswordActivity.java)
+### 4. [MainPasswordActivity](./Docs#MainPasswordActivity)
 
   `비밀번호 찾기 엑티비티`
 
-### 5. [MainActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/MainActivity.java)
+### 5. [MainActivity](./Docs#MainActivity)
 
   `연동된 계정을 추가, 삭제, 접속, 회원 로그아웃을 담당하는 허브 역할의 엑티비티`
 
-### 6. [GameListActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameListActivity.java)
+### 6. [GameListActivity](./Docs#GameListActivity)
 
   `연동할 게임 계정을 추가하기 위해 진입하는 첫 화면. 연동 가능한 게임목록 엑티비티`
 
-### 7. [GameLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameLoginActivity.java)
+### 7. [GameLoginActivity](./Docs#GameLoginActivity)
 
   `연동 가능한 게임사 로그인 엑티비티`
 
-### 8. [GameChActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameChActivity.java)
+### 8. [GameChActivity](./Docs#GameChActivity)
 
   `게임사 로그인에 성공할 시 나오는 엑티비티. 게임 내 계정 목록이 나오며 선택할 수 있음.`
 
-### 9. [PopupActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/PopupActivity.java)
+### 9. [PopupActivity](./Docs#PopupActivity)
 
   `각종 경고문구와 결정을 요구하는 엑티비티 기반 팝업창`
 
-### 10. [CheckableLinearLayout](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/CheckableLinearLayout.java)
+### 10. [CheckableLinearLayout](./Docs#CheckableLinearLayout)
 
   `리스트뷰 사용시 체크박스 xml을 관리하는 클래스`
 
