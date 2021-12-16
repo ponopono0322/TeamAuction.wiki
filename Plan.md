@@ -79,10 +79,29 @@ button2.click() {
 }
 
 button3.click(){ moveLogin(); }                  // 로그인 화면으로 전환
-
 button4.click(){ moveBack(); }                   // 이전 화면으로 전환
 
+```
+
+### MainPasswordActivity
+```
+Button button1, button2;          // 재발급, 뒤로가기 버튼
+Text text1;                       // 이메일 입력필드
+button1.click() {                 // 재발급 버튼을 눌렀을 때
+  if( text1.correct() ) {         // 입력필드 값이 데이터베이스에 있다면
+    sendEmail();                  // 사용자에게 이메일을 발송
+    notice();                     // 사용자에게 상황을 알려줌
+    moveLogin();                  // 로그인화면으로 전환
+  }
+  else if( !text1.correct() ) {   // 입력필드 값이 데이터베이스에 없다면
+    notice();                     // 잘못됨을 알려줌
+  }
+  else {                          // 그 외의 문제에 대해선
+    notice();                     // 경고 메세지를 안내
+  }
 }
+
+button2.click() { moveBack(); }   // 뒤로가기
 ```
 
 ### MainActivity
