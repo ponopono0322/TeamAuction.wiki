@@ -13,7 +13,7 @@
 ### 구현
 
 ## Project Algorithm
-### MainStartActivity
+### [MainStartActivity](./Docs#MainStartActivity)
 
 - Sudocode
 
@@ -28,7 +28,7 @@ button2.click(){ moveSignup(); }  // 회원가입 화면으로 전환
 ![MainStartActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainStartActivity.png)
 
 
-### MainLoginActivity
+### [MainLoginActivity](./Docs#MainLoginActivity)
 
 - Sudocode
 
@@ -55,7 +55,7 @@ button4.click(){ moveBack(); }                   // 뒤로가기
 
 ![MainLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainLoginActivity.png)
 
-### MainSignupActivity
+### [MainSignupActivity](./Docs#MainSignupActivity)
 
 - Sudocode
 
@@ -105,7 +105,7 @@ button4.click(){ moveBack(); }                   // 이전 화면으로 전환
 
 ![MainSignupActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainSignupActivity.png)
 
-### MainPasswordActivity
+### [MainPasswordActivity](./Docs#MainPasswordActivity)
 
 - Sudocode
 
@@ -132,7 +132,7 @@ button2.click() { moveBack(); }   // 뒤로가기
 - Flowchart
 `None`
 
-### MainActivity
+### [MainActivity](./Docs#MainActivity)
 
 - Sudocode
 
@@ -156,7 +156,7 @@ button3.click() {                    // 뒤로가기 버튼을 누르면
 
 ![MainActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainActivity.png)
 
-### GameListActivity
+### [GameListActivity](./Docs#GameListActivity)
 
 - Sudocode
 
@@ -172,7 +172,7 @@ button2.click() { moveBack(); }        // 뒤로가기
 
 ![GameListActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameListActivity.png)
 
-### GameLoginActivity
+### [GameLoginActivity](./Docs#GameLoginActivity)
 
 - Sudocode
 
@@ -198,7 +198,8 @@ button2.click(){ moveBack(); }                   // 뒤로가기
 - Flowchart
 
 ![GameLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameLoginActivity.png)
-### GameChActivity
+
+### [GameChActivity](./Docs#GameChActivity)
 
 - Sudocode
 
