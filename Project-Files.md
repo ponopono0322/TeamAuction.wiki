@@ -1,6 +1,6 @@
 ## Java Files
-### 1. [MainStartActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/MainStartActivity.java)
-
+### 1. [MainStartActivity](./Docs#GameAccountInfo)
+  `https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/MainStartActivity.java`
   `앱 실행시 첫화면. 회원로그인 혹은 회원가입 페이지로 이동할 수 있게 해주는 엑티비티`
 
 ### 2. [MainLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/MainStartActivity.java)
