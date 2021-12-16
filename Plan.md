@@ -169,4 +169,12 @@ button1.click() {                   // 캐릭터 선택 버튼을 눌렀을 때
 button2.click() { moveBack(); }     // 뒤로가기
 ```
 
+## Algorithm
 
+### MainStartActivity
+### MainLoginActivity
+### MainSignupActivity
+### MainPasswordActivity
+### MainActivity
+### GameListActivity
+### GameChActivity
