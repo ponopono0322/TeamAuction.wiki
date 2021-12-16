@@ -10,12 +10,12 @@
 
 * 변수
 ```java
-private String LoginID;        // 계정 아이디
-private String LoginPW;        // 계정 비밀번호
-private String gameName;       // 게임 이름
-private String characterName;  // 게임 캐릭터 이름
-private String gamePublisherID;// 게임 계정 아이디
-private String gamePublisherPW;// 게임 계정 비밀번호
+private String LoginID;            // 계정 아이디
+private String LoginPW;            // 계정 비밀번호
+private String gameName;           // 게임 이름
+private String characterName;      // 게임 캐릭터 이름
+private String gamePublisherID;    // 게임 계정 아이디
+private String gamePublisherPW;    // 게임 계정 비밀번호
 ```
 * 메소드
 
@@ -42,12 +42,10 @@ private String gamePublisherPW;// 게임 계정 비밀번호
   [`RecyclerViewAdapter(ArrayList<ListViewItem> list)`]()
 * 변수
 ```java
-private ArrayList<RecyclerItem> mData = null;
-// 리스너 객체 참조를 저장하는 변수
-private OnItemClickListener mListener = null;
-// 체크박스 하나만 고르게 하는 것들
-private static CheckBox lastChecked = null;
-protected static int lastCheckedPos = 0;
+private ArrayList<RecyclerItem> mData;       // 리스너 객체 참조를 저장하는 변수
+private OnItemClickListener mListener;       // 리스너
+private static CheckBox lastChecked;         // 체크박스 하나만 고르게 하는 것
+protected static int lastCheckedPos;         // 체크박스 하나만 고르게 하는 것
 ```
 * 메소드
 
@@ -98,7 +96,25 @@ private Map<String, String> map;
 * 메소드
   [`getParams`]()
 
+### CheckableLinearLayout
+* 정의
 
+  `체크박스에 관해서 직접 설정하기 위해 만든 클래스`
+
+* 선언
+
+  [`None`]()
+
+* 변수
+```java
+// 변수 없음
+```
+
+* 메소드
+  [`CheckableLinearLayout`]()
+[`isChecked`]()
+[`toggle`]()
+[`setChecked`]()
 
 
 
