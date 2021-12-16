@@ -24,6 +24,7 @@ button2.click(){ moveSignup(); }  // 회원가입 화면으로 전환
 ```
 
 - Flowchart
+![MainStartActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainStartActivity.png)
 <img src="https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainStartActivity.png">
 
 ### MainLoginActivity
