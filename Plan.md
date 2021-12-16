@@ -102,7 +102,7 @@ button4.click(){ moveBack(); }                   // 이전 화면으로 전환
 ```
 
 - Flowchart
-<img src="https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainSignupActivity.png">
+
 ![MainSignupActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainSignupActivity.png)
 
 ### MainPasswordActivity
@@ -153,7 +153,7 @@ button3.click() {                    // 뒤로가기 버튼을 누르면
 ```
 
 - Flowchart
-<img src="https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainActivity.png">
+
 ![MainActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainActivity.png)
 
 ### GameListActivity
@@ -169,7 +169,7 @@ button2.click() { moveBack(); }        // 뒤로가기
 ```
 
 - Flowchart
-<img src="https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameListActivity.png">
+
 ![GameListActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameListActivity.png)
 
 ### GameLoginActivity
@@ -196,7 +196,7 @@ button2.click(){ moveBack(); }                   // 뒤로가기
 ```
 
 - Flowchart
-<img src="https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameLoginActivity.png">
+
 ![GameLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameLoginActivity.png)
 ### GameChActivity
 
@@ -221,5 +221,5 @@ button2.click() { moveBack(); }     // 뒤로가기
 ```
 
 - Flowchart
-<img src="https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameChActivity.png">
+
 ![GameChActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameChActivity.png)
