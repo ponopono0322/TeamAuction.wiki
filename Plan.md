@@ -12,13 +12,19 @@
 - [사용자 인터페이스(수정전)]
 ### 구현
 
-## 프로젝트 Sudo code
+## Project Algorithm
 ### MainStartActivity
+
+- Sudocode
+
 ```
 Button button1, button2;          // 로그인, 회원가입 버튼
 button1.click(){ moveLogin(); }   // 로그인 화면으로 전환
 button2.click(){ moveSignup(); }  // 회원가입 화면으로 전환
 ```
+
+- Flowchart
+![MainStartActivity](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639403564.png){width="100dp"}
 
 ### MainLoginActivity
 ```
