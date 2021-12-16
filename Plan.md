@@ -52,7 +52,7 @@ button4.click(){ moveBack(); }                   // 뒤로가기
 ```
 
 - Flowchart
-<img src="https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainLoginActivity.png">
+
 ![MainLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainLoginActivity.png)
 
 ### MainSignupActivity
