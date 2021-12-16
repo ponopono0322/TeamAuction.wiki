@@ -15,10 +15,13 @@ TeamAuction wiki
 # Project Files
   - [Java Files](./Project-Files#Java-Files)
   - [Xml Files](./Project-Files#Xml-Files)
+  - [Php Files](./Project-Files#Php-Files)
 
 # Docs
   - [Class](./Docs#Class)
   - [Function](./Docs#Function)
+  - [PHP](./Docs#PHP)
 
 # 프로젝트 수정
-  - 버전관리이력
+  - [pull request 기록](https://github.com/ponopono0322/TeamAuction/pulls)
+  - [branch 기록](https://github.com/ponopono0322/TeamAuction/network)
