@@ -34,7 +34,7 @@ button1.click(){
   else {                                         // 입력이 없거나 그 외의 문제일 때
     print("no action");                          // 잘못된 행위라고 알려줌
   }
- }   
+}   
 button2.click(){ moveSignup(); }                 // 회원가입 화면으로 전환
 button3.click(){ movePassword(); }               // 비밀번호 찾기 화면으로 전환
 button4.click(){ moveBack(); }                   // 뒤로가기
@@ -45,6 +45,7 @@ button4.click(){ moveBack(); }                   // 뒤로가기
 Text email, password, pwck, name, phone, id;     // 회원가입시 필요한 항목들(입력필드)
 bool check = false;                              // 아이디검사 했을 때 등록 가능한 아이디라면 true로 변경
 Button button1, button2, button3, button4;       // 아이디검사, 회원가입, 로그인, 뒤로가기 버튼
+
 button1.click() {                                // 아이디검사 버튼을 눌렀을 때
   if( id.correct() ) {                           // 아이디가 등록이 가능하면
     id.fix();                                    // 아이디 입력필드를 수정 불가능하게 바꾸고
@@ -52,6 +53,8 @@ button1.click() {                                // 아이디검사 버튼을 �
   else {                                         // 어떤 이유로 잘못된 경우는
     notice();                                    // 경고 알림
   }
+}
+
 button2.click() {
   // 모든 입력필드가 입력받았고, 사용 가능한 아이디라면
   if( (email, password, pw, pwck, name, phone, id) is good and check is true) {
@@ -76,7 +79,75 @@ button2.click() {
 }
 
 button3.click(){ moveLogin(); }                  // 로그인 화면으로 전환
+
 button4.click(){ moveBack(); }                   // 이전 화면으로 전환
 
 }
 ```
+
+### MainActivity
+```
+Button button1, button2, button3;    // 로그인, 계정추가, 뒤로가기 버튼
+Listview view1;                      // 연동된 계정을 보여주는 리스트뷰
+
+view1.show();                        // 리스트뷰에 연동된 계정들을 보여줌
+
+button1.click() { moveAuction(); }   // 경매장으로 이동
+button2.click() { moveGameList(); }  // 게임목록으로 이동
+
+button3.click() {                    // 뒤로가기 버튼을 누르면
+  notice();                          //알림창을 띄워주고
+  if(yes) { moveLogin(); }           // 뒤로가고자 하면 로그인화면으로 가고
+  else { stay(); }                   // 그것이 아니라면 현재화면 유지
+}
+```
+
+### GameListActivity
+```
+Button button1, button2;               // 게임선택, 뒤로가기 버튼
+Listview view1;                        // 연동가능한 게임목록을 보여주는 리스트뷰
+view1.show();                          // 게임목록을 띄워줌
+button1.click() { moveGameLogin(); }   // 게임사 로그인페이지로 이동
+button2.click() { moveBack(); }        // 뒤로가기
+```
+
+### GameLoginActivity
+```
+Button button1, button2;                        // 로그인, 회원가입, 비밀번호 찾기, 뒤로가기 버튼
+Text text1, text2;                              // 아이디, 비밀번호 입력필드
+
+button1.click(){
+  if( text1.correct() and text2.correct() ) {   // 아이디와 비밀번호 모두 잘 입력했을 때
+    moveMain();                                 // 메인화면으로 이동
+  }
+  else if( text1.correct() or text2.correct() ){ // 아이디나 비밀번호를 잘못 입력했을 때
+    loginFail();                                 // 로그인 실패
+  }
+  else {                                         // 입력이 없거나 그 외의 문제일 때
+    print("no action");                          // 잘못된 행위라고 알려줌
+  }
+}   
+
+button2.click(){ moveBack(); }                   // 뒤로가기
+```
+
+### GameChActivity
+```
+Button button1, button2;            // 캐릭터 선택, 뒤로가기 버튼
+Listview view1;                     // 연동가능한 캐릭터 목록을 보여주는 리스트뷰
+view1.show();                       // 캐릭터 목록을 띄워줌
+
+button1.click() {                   // 캐릭터 선택 버튼을 눌렀을 때  
+  if(connection is OK) {            // 서버와 연결이 정상적이라면
+    db.connect();                   // 데이터베이스에 등록
+    notice();                       // 성공 메세지를 띄워줌
+    moveMain();                     // 메인화면으로 이동
+  }
+  else {                            // 서버와 연결이 실패했으면
+    notice();                       // 사용자에게 알려줌
+  }
+}
+button2.click() { moveBack(); }     // 뒤로가기
+```
+
+
