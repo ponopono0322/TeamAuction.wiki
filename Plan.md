@@ -24,7 +24,7 @@ button2.click(){ moveSignup(); }  // 회원가입 화면으로 전환
 ```
 
 - Flowchart
-![MainStartActivity](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639403564.png){width="100dp"}
+<img src="https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639403564.png" width="200px">
 
 ### MainLoginActivity
 ```
