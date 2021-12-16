@@ -182,6 +182,23 @@ private boolean isSelected; // 선택 부울
 [`getRegnumber()`]()
 [`getSelected()`]()
 
+### RecyclerViewDecoration
+* 정의
+
+  `리사이클러뷰 간격에 관련된 클래스`
+
+* 선언
+
+  [`RecyclerViewDecoration(int divHeight)`]()
+
+* 변수
+```java
+private final int divHeight;        // 아이템 간의 간격
+```
+
+* 메소드
+  [`getItemOffsets(@NonNull Rect outRect, @NonNull View view, @NonNull RecyclerView parent, @NonNull RecyclerView.State state)`]()
+
 
 
 
