@@ -115,19 +115,244 @@ private Map<String, String> map;
 ### MainStartActivity
 * 정의
 
-  `앱 시작시 첫 화면. 로그인과 회원가입을 선택할 수 있다`
+  `앱 로고와 로그인과 회원가입 버튼이 있고, 이 버튼에 클릭 이벤트를 설정해서 각각의 페이지를 이동한다.`
 
 * 변수
 ```java
-Button goLoginButton = findViewById(R.id.go_login);
-Button goSignupButton = findViewById(R.id.go_signup);
+Button goLoginButton;    // 로그인화면 전환 버튼
+Button goSignupButton;   // 회원가입 화면 전환 버튼
+Intent intent;           // Intent로 엑티비티 간 데이터 전송
 ```
 
 * 기능
 ```java
+// 버튼 작동에 관한 함수 재정의
 @Override
 public void onClick(View view) { // code... };
 ```
+
+### MainLoginActivity
+* 정의
+
+  `아이디와 비밀번호 입력 필드와 로그인 버튼이 있다. 이 입력필드와 로그인 버튼으로 로그인을 수행할 수 있다. 텍스트 뷰 형태로 만들어둔 문구에 터치 이벤트를 넣어 비밀번호를 찾거나 회원가입을 할 수 있는 엑티비티를 넘어갈 수 있다.`
+
+* 변수
+```java
+private EditText login_id, login_pw;    // 로그인을 위한 아이디와 비밀번호를 입력받는 필드
+private GameAccountInfo account_data;   // 계정 정보를 갖고 있기 위한 객체
+ImageButton back_button;                // 뒤로가기를 위한 이미지 버튼
+Button button;                          // 로그인 버튼
+Intent intent;                          // Intent로 엑티비티 간 데이터 전송
+String purl;                            // 통신할 php 주소
+PHPRequest validateRequest;             // 데이터 전송을 위한 데이터 세팅
+RequestQueue queue;                     // 큐를 생성
+TextView return_signup_textview;        // 회원가입 텍스트뷰
+TextView return_find_password;          // 비밀번호 찾기 텍스트뷰
+```
+
+* 기능
+```java
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+// onResponse 함수 재정의
+@Override
+public void onResponse(String response) { // code... }
+
+```
+
+### MainSignupActivity
+* 정의
+
+  `이름, 전화번호, 이메일, 아이디, 비밀번호, 비밀번호 확인 입력필드와 아이디 중복검사, 회원가입 버튼을 가지고 있다. 이미 회원가입을 했다면 텍스트뷰 클릭 이벤트를 통해 바로 이동할 수 있다.`
+
+* 변수
+```java
+// 회원가입에 필요한 데이터를 입력받는 필드들
+private EditText join_email, join_password, join_pwck, join_name, join_phone, join_id;
+private boolean validate = false;  // 아이디 중복검사시 성공 여부를 받는 boolean 값
+private AlertDialog dialog;        // 경고창을 띄우는 변수
+ImageButton back_button;           // 이미지 버튼을 정의
+Button checkIdButton;              // 아이디 중복검사를 수행하는 버튼
+Intent intent;                     // Intent로 엑티비티 간 데이터 전송
+String purl;                       // 통신할 php 주소
+PHPRequest validateRequest;        // 데이터 전송을 위한 데이터 세팅
+RequestQueue queue;                // 큐를 생성
+Button SignUpButton;               // 회원가입 버튼
+TextView goLoginButton;            // 로그인화면으로 바로 이동하는 텍스트뷰
+```
+
+* 기능
+```java
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+// onResponse 함수 재정의
+@Override
+public void onResponse(String response) { // code... }
+
+```
+
+### MainPasswordActivity
+* 정의
+
+  `이메일 입력 필드와 비밀번호 찾기 버튼이 있다.`
+
+* 변수
+```java
+ImageButton back_button;     // 뒤로가기 버튼
+Button send_email;           // 이메일 전송 버튼
+Intent intent;               // Intent로 엑티비티 간 데이터 전송
+
+```
+
+* 기능
+```java
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+```
+
+### MainActivity
+* 정의
+
+  `리사이클러뷰, 계정 추가버튼, 경매장 이동버튼이 있다.`
+
+* 변수
+```java
+RecyclerView mRecyclerView;          // 리사이클러뷰 정의
+RecyclerViewAdapter mAdapter;        // 리사이클러뷰 어뎁터 정의
+ArrayList<ListViewItem> mList;       // 리사이클러뷰 안에 들어갈 객체 정의
+// 엑티비티 콜백 변수, intent에 대한 응답을 받아줌
+private ActivityResultLauncher<Intent> mStartForResult;
+private int last_pos;                // 리사이클러뷰 안에 정의된 체크박스의 마지막 위치 변수
+private GameAccountInfo accountInfo; // 계정 정보에 대한 객체
+Intent account_info;                 // intent를 받아옴
+Intent intent;                       // Intent로 엑티비티 간 데이터 전송
+String purl;                         // 통신할 php 주소
+PHPRequest validateRequest;          // 데이터 전송을 위한 데이터 세팅
+RequestQueue queue;                  // 큐를 생성
+ImageButton go_logout;               // 뒤로가기 버튼
+ImageView add_account;               // 새로운 연동 계정 추가 버튼
+RecyclerViewAdapter mAdapter;        // 리사이클러뷰에 어뎁터 객체 지정.
+Button go_login;                     // 로그인 버튼
+```
+
+* 기능
+```java
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+// 액티비티 콜백 함수 재정의
+@Override
+public void onActivityResult(ActivityResult result) { // code... }
+
+// onResponse 함수 재정의
+@Override
+public void onResponse(String response) { // code... }
+
+// 리사이클러뷰에 데이터 추가를 위한 함수
+public void addItem(String title, String desc, Boolean checkbox) { // code... }
+
+```
+
+### GameLoginActivity
+* 정의
+
+  `아이디와 비밀번호 입력 필드와 로그인 버튼이 있다`
+
+* 변수
+```java
+private EditText game_id, game_pw;      // 게임 로그인 아이디, 비밀번호 입력 필드
+private GameAccountInfo accountInfo;    // 계정 정보를 받기 위한 GameAccountInfo 객체 생성
+Intent account_info;                    // intent를 받아옴
+Intent intent;                          // Intent로 엑티비티 간 데이터 전송
+TextView gameName;                      // 게임 이름 텍스트뷰
+Button publisher_login_btn;             // 로그인 버튼
+String purl;                            // 통신할 php 주소
+PHPRequest validateRequest;             // 데이터 전송을 위한 데이터 세팅
+RequestQueue queue;                     // 큐를 생성
+ImageButton back_add_publisher;         // 뒤로가기 버튼
+```
+
+* 기능
+```java
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+// onResponse 함수 재정의
+@Override
+public void onResponse(String response) { // code... }
+
+```
+
+### GameListActivity
+* 정의
+
+  `리스트뷰와 체크한 리스트의 정보를 받아 넘기는 버튼이 있다`
+
+* 변수
+```java
+private ListViewAdapter adapter;        // 리스트뷰 어뎁터
+private ListView listview;              // 리스트뷰
+private GameAccountInfo accountInfo;    // 계정 정보를 받기 위한 GameAccountInfo 객체 생성
+Intent account_info;                    // intent를 받아옴
+Intent intent;                          // Intent로 엑티비티 간 데이터 전송
+ImageButton go_main;                    // 뒤로가기 버튼
+String purl;                            // 통신할 php 주소
+PHPRequest validateRequest;             // 데이터 전송을 위한 데이터 세팅
+RequestQueue queue;                     // 큐를 생성
+Button publisher_login;                 // 로그인 버튼
+```
+
+* 기능
+```java
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+// onResponse 함수 재정의
+@Override
+public void onResponse(String response) { // code... }
+
+```
+
+### GameChActivity
+* 정의
+
+  `캐릭터 선택 리스트뷰와 계정연동버튼이 있다.`
+
+* 변수
+```java
+private GameAccountInfo accountInfo;    // 계정 정보를 받기 위한 GameAccountInfo 객체 생성
+Intent account_info;                    // intent를 받아옴
+Intent intent;                          // Intent로 엑티비티 간 데이터 전송
+ImageButton CanalAdda;                  // 뒤로가기 버튼
+ListView listview;                      // 리스트뷰 변수
+ListViewAdapter adapter;                // 리스트뷰 어뎁터
+String purl;                            // 통신할 php 주소
+PHPRequest validateRequest;             // 데이터 전송을 위한 데이터 세팅
+RequestQueue queue;                     // 큐를 생성
+Button selectCharacter;                 // 캐릭터 선택 버튼
+```
+
+* 기능
+```java
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+// onResponse 함수 재정의
+@Override
+public void onResponse(String response) { // code... }
+
+```
+
 
 ## Static Variables
 ### lastChecked
