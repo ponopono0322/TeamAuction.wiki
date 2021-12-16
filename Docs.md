@@ -80,7 +80,7 @@ ImageButton deleteBox;
 ### PHPRequest
 * 정의
 
-  `php 통신을 위해 HashMap을 만드는 클래스. 혹은 엑티비티간에 intent 객체 전송을 위한 클래스.`
+  `php 통신을 위해 HashMap을 만드는 클래스. 혹은 엑티비티간에 intent 객체 전송을 위한 클래스`
 
 * 선언
 
@@ -115,7 +115,7 @@ private Map<String, String> map;
 ### MainStartActivity
 * 정의
 
-  `앱 로고와 로그인과 회원가입 버튼이 있고, 이 버튼에 클릭 이벤트를 설정해서 각각의 페이지를 이동한다.`
+  `앱 로고와 로그인과 회원가입 버튼이 있고, 이 버튼에 클릭 이벤트를 설정해서 각각의 페이지를 이동한다`
 
 * 변수
 ```java
@@ -134,7 +134,7 @@ public void onClick(View view) { // code... };
 ### MainLoginActivity
 * 정의
 
-  `아이디와 비밀번호 입력 필드와 로그인 버튼이 있다. 이 입력필드와 로그인 버튼으로 로그인을 수행할 수 있다. 텍스트 뷰 형태로 만들어둔 문구에 터치 이벤트를 넣어 비밀번호를 찾거나 회원가입을 할 수 있는 엑티비티를 넘어갈 수 있다.`
+  `아이디와 비밀번호 입력 필드와 로그인 버튼이 있다. 이 입력필드와 로그인 버튼으로 로그인을 수행할 수 있다. 텍스트 뷰 형태로 만들어둔 문구에 터치 이벤트를 넣어 비밀번호를 찾거나 회원가입을 할 수 있는 엑티비티를 넘어갈 수 있다`
 
 * 변수
 ```java
@@ -165,7 +165,7 @@ public void onResponse(String response) { // code... }
 ### MainSignupActivity
 * 정의
 
-  `이름, 전화번호, 이메일, 아이디, 비밀번호, 비밀번호 확인 입력필드와 아이디 중복검사, 회원가입 버튼을 가지고 있다. 이미 회원가입을 했다면 텍스트뷰 클릭 이벤트를 통해 바로 이동할 수 있다.`
+  `이름, 전화번호, 이메일, 아이디, 비밀번호, 비밀번호 확인 입력필드와 아이디 중복검사, 회원가입 버튼을 가지고 있다. 이미 회원가입을 했다면 텍스트뷰 클릭 이벤트를 통해 바로 이동할 수 있다`
 
 * 변수
 ```java
@@ -198,7 +198,7 @@ public void onResponse(String response) { // code... }
 ### MainPasswordActivity
 * 정의
 
-  `이메일 입력 필드와 비밀번호 찾기 버튼이 있다.`
+  `이메일 입력 필드와 비밀번호 찾기 버튼이 있다`
 
 * 변수
 ```java
@@ -219,7 +219,7 @@ public void onClick(View view) { // code... }
 ### MainActivity
 * 정의
 
-  `리사이클러뷰, 계정 추가버튼, 경매장 이동버튼이 있다.`
+  `리사이클러뷰, 계정 추가버튼, 경매장 이동버튼이 있다`
 
 * 변수
 ```java
@@ -325,7 +325,7 @@ public void onResponse(String response) { // code... }
 ### GameChActivity
 * 정의
 
-  `캐릭터 선택 리스트뷰와 계정연동버튼이 있다.`
+  `캐릭터 선택 리스트뷰와 계정연동버튼이 있다`
 
 * 변수
 ```java
@@ -366,7 +366,7 @@ public void onResponse(String response) { // code... }
 ### lastCheckedPos
 * 정의
 
-  `리사이클러뷰에서 사용되는 선택 위치. 사용자가 마지막으로 선택한 항목의 위치.`
+  `리사이클러뷰에서 사용되는 선택 위치. 사용자가 마지막으로 선택한 항목의 위치`
 * Object type
 
   `int`
