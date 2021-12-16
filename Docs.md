@@ -103,7 +103,7 @@ private Map<String, String> map;
 
 * 선언
 
-  [`None`]()
+  `None`
 
 * 변수
 ```java
@@ -111,13 +111,73 @@ private Map<String, String> map;
 ```
 
 * 메소드
-  [`CheckableLinearLayout`]()
-[`isChecked`]()
-[`toggle`]()
-[`setChecked`]()
+  [`CheckableLinearLayout(Context context, AttributeSet attrs)`]()
+[`isChecked()`]()
+[`toggle()`]()
+[`setChecked(boolean checked)`]()
 
+### ListViewAdapter
+* 정의
 
+  `리스트뷰 어뎁터를 정의하는 클래스`
 
+* 선언
+
+  [`ListViewAdapter()`]()
+
+* 변수
+```java
+private ArrayList<ListViewItem> listViewItemList; // Adapter에 추가된 데이터를 저장하기 위한 ArrayList
+private ArrayList<ListViewItem> filteredItemList; // 필터링된 결과 데이터를 저장하기 위한 ArrayList
+Filter listFilter;
+final int pos;
+final Context context;
+ListViewItem listViewItem;
+```
+
+* 메소드
+  [`getCount()`]()
+[`getView(int position, View convertView, ViewGroup parent)`]()
+[`getItemId(int position)`]()
+[`getItem(int position)`]()
+[`addItem(Drawable icon, String text, String msg)`]()
+[`getFilter()`]()
+[`publishResults(CharSequence constraint, FilterResults results)`]()
+[`addAuctionItem(Drawable icon, String text, String msg, String uninum, String regnum)`]()
+[`performFiltering(CharSequence constraint)`]()
+
+### ListViewItem
+* 정의
+
+  `리스트뷰 안에 들어가는 항목들을 정의하는 클래스`
+
+* 선언
+
+  [`ListViewItem()`]()
+
+* 변수
+```java
+private Drawable icon;      // 이미지
+private String text;        // 텍스트 1
+private String massage;     // 텍스트 2
+private String uninumber;   // 텍스트 3
+private String regnumber;   // 텍스트 4
+private boolean isSelected; // 선택 부울
+```
+
+* 메소드
+  [`setIcon(Drawable icon)`]()
+[`setText(String text)`]()
+[`setMassage(String massage)`]()
+[`setUninumber(String uninumber)`]()
+[`setRegnumber(String regnumber)`]()
+[`setSelected(boolean selected)`]()
+[`getIcon()`]()
+[`getText()`]()
+[`getMassage()`]()
+[`getUninumber()`]()
+[`getRegnumber()`]()
+[`getSelected()`]()
 
 
 
