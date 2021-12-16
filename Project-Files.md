@@ -40,43 +40,52 @@
 
   `리스트뷰 사용시 체크박스 xml을 관리하는 클래스`
 
-### 11. [ListViewAdapter](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java)
+### 11. [ListViewAdapter](./Docs#ListViewAdapter)
 
   `리스트뷰 관련 설정 클래스`
 
-### 12. [GameAccountInfo](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java)
+### 12. [GameAccountInfo](./Docs#GameAccountInfo)
 
   `Intent 객체 전달을 위한 클래스`
 
-### 13. [ListViewItem](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java)
+### 13. [ListViewItem](./Docs#ListViewItem)
 
   `리스트뷰 안에 들어갈 항목을 정의하는 클래스`
 
-### 14. [RecyclerViewAdapter](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewAdapter.java)
+### 14. [RecyclerViewAdapter](./Docs#RecyclerViewAdapter)
+
   `리사이클러뷰 관련 설정 클래스`
 
-### 15. [RecyclerViewDecoration](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewDecoration.java)
+### 15. [RecyclerViewDecoration](./Docs#RecyclerViewDecoration)
+
   `리사이클러뷰 레이아웃 관련 설정 클래스`
 
-### 16. [AuctionScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/AuctionScreen.java)
+### 16. [AuctionScreen](./Docs#AuctionScreen)
+
   `경매장 메인 엑티비티`
 
-### 17. [BuyingScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/BuyingScreen.java)
+### 17. [BuyingScreen](./Docs#BuyingScreen)
+
   `경매장 아이템 구입 엑티비티`
 
-### 18. [DeleteScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/DeleteScreen.java)
+### 18. [DeleteScreen](./Docs#DeleteScreen)
+
   `경매장 아이템 삭제 엑티비티`
 
-### 19. [FixScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/FixScreen.java)
+### 19. [FixScreen](./Docs#FixScreen)
+
   `경매장 등록된 아이템 수정 엑티비티`
 
-### 20. [SellingItemScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/SellingItemScreen.java)
+### 20. [SellingItemScreen](./Docs#SellingItemScreen)
+
   `현재 경매장에 등록된 내 판매 아이템 목록 엑티비티`
 
-### 21. [SellingScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/SellingScreen.java)
+### 21. [SellingScreen](./Docs#SellingScreen)
+
   `경매장 아이템 판매등록 엑티비티`
 
-### 22. [PHPRequest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/PHPRequest.java)
+### 22. [PHPRequest](./Docs#PHPRequest)
+
   `php 통신 시 전송 해시맵 설정 클래스`
 
 ## Xml Files
