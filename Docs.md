@@ -98,7 +98,7 @@ private Map<String, String> map;
 
   [`getParams`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/PHPRequest.java#L94)
 
-### CheckableLinearLayout
+### [CheckableLinearLayout](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/CheckableLinearLayout.java)
 * 정의
 
   `체크박스에 관해서 직접 설정하기 위해 만든 클래스`
@@ -208,7 +208,7 @@ private final int divHeight;        // 아이템 간의 간격
 
 ## Function
 
-### MainStartActivity
+### [MainStartActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/MainStartActivity.java)
 * 정의
 
   `앱 로고와 로그인과 회원가입 버튼이 있고, 이 버튼에 클릭 이벤트를 설정해서 각각의 페이지를 이동한다`
@@ -227,7 +227,7 @@ Intent intent;           // Intent로 엑티비티 간 데이터 전송
 public void onClick(View view) { // code... };
 ```
 
-### MainLoginActivity
+### [MainLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/MainStartActivity.java)
 * 정의
 
   `아이디와 비밀번호 입력 필드와 로그인 버튼이 있다. 이 입력필드와 로그인 버튼으로 로그인을 수행할 수 있다. 텍스트 뷰 형태로 만들어둔 문구에 터치 이벤트를 넣어 비밀번호를 찾거나 회원가입을 할 수 있는 엑티비티를 넘어갈 수 있다`
@@ -258,7 +258,7 @@ public void onResponse(String response) { // code... }
 
 ```
 
-### MainSignupActivity
+### [MainSignupActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/MainSignupActivity.java)
 * 정의
 
   `이름, 전화번호, 이메일, 아이디, 비밀번호, 비밀번호 확인 입력필드와 아이디 중복검사, 회원가입 버튼을 가지고 있다. 이미 회원가입을 했다면 텍스트뷰 클릭 이벤트를 통해 바로 이동할 수 있다`
@@ -291,7 +291,7 @@ public void onResponse(String response) { // code... }
 
 ```
 
-### MainPasswordActivity
+### [MainPasswordActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/MainPasswordActivity.java)
 * 정의
 
   `이메일 입력 필드와 비밀번호 찾기 버튼이 있다`
@@ -312,7 +312,7 @@ public void onClick(View view) { // code... }
 
 ```
 
-### MainActivity
+### [MainActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/MainActivity.java)
 * 정의
 
   `리사이클러뷰, 계정 추가버튼, 경매장 이동버튼이 있다`
@@ -356,7 +356,7 @@ public void addItem(String title, String desc, Boolean checkbox) { // code... }
 
 ```
 
-### GameLoginActivity
+### [GameLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameLoginActivity.java)
 * 정의
 
   `아이디와 비밀번호 입력 필드와 로그인 버튼이 있다`
@@ -387,7 +387,7 @@ public void onResponse(String response) { // code... }
 
 ```
 
-### GameListActivity
+### [GameListActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameListActivity.java)
 * 정의
 
   `리스트뷰와 체크한 리스트의 정보를 받아 넘기는 버튼이 있다`
@@ -418,7 +418,7 @@ public void onResponse(String response) { // code... }
 
 ```
 
-### GameChActivity
+### [GameChActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameChActivity.java)
 * 정의
 
   `캐릭터 선택 리스트뷰와 계정연동버튼이 있다`
@@ -449,7 +449,7 @@ public void onResponse(String response) { // code... }
 
 ```
 
-### PopupActivity
+### [PopupActivity](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/PopupActivity.java)
 * 정의
 
   `팝업창을 구성하는 엑티비티형 dialog`
