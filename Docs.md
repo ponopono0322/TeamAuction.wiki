@@ -39,7 +39,7 @@ private String gamePublisherPW;    // 게임 계정 비밀번호
   `리사이클러 뷰 정의를 위한 클래스`
 * 선언
 
-  [`RecyclerViewAdapter(ArrayList<ListViewItem> list)`]()
+  [`RecyclerViewAdapter(ArrayList<ListViewItem> list)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewAdapter.java#L21)
 * 변수
 ```java
 private ArrayList<RecyclerItem> mData;       // 리스너 객체 참조를 저장하는 변수
@@ -49,11 +49,11 @@ protected static int lastCheckedPos;         // 체크박스 하나만 고르게
 ```
 * 메소드
 
-  [`setOnItemClickListener(OnItemClickListener listener)`]()
-[`onBindViewHolder(SimpleTextAdapter.ViewHolder holder, int position)`]()
-[`getItemCount()`]()
-[`BoxChanger(SimpleTextAdapter.ViewHolder holder, int position)`]()
-[`removeAt(int position)`]()
+  [`setOnItemClickListener(OnItemClickListener listener)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewAdapter.java#L30)
+[`onBindViewHolder(SimpleTextAdapter.ViewHolder holder, int position)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewAdapter.java#L112)
+[`getItemCount()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewAdapter.java#L124)
+[`BoxChanger(SimpleTextAdapter.ViewHolder holder, int position)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewAdapter.java#L128)
+[`removeAt(int position)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewAdapter.java#L162)
 
 ### ViewHolder
 * 정의
@@ -62,7 +62,7 @@ protected static int lastCheckedPos;         // 체크박스 하나만 고르게
 
 * 선언
 
-  [`ViewHolder(View itemView)`]()
+  [`ViewHolder(View itemView)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewAdapter.java#L40)
 
 * 변수
 
