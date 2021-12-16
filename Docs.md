@@ -62,7 +62,7 @@ protected static int lastCheckedPos;         // 체크박스 하나만 고르게
 
 * 선언
 
-  [`ViewHolder(View itemView)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewAdapter.java#L40)
+  [`ViewHolder(View itemView)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewAdapter.java#L46)
 
 * 변수
 
@@ -82,12 +82,13 @@ ImageButton deleteBox;
 
 * 선언
 
-  [`PHPRequest(url, listener)`]()
-[`PHPRequest(url, userID, listener)`]()
-[`PHPRequest(url, userID, userPW, listener)`]()
-[`PHPRequest(url, gameName, userID, userPW, listener)`]()
-[`PHPRequest(url, userName, userPhone, userEmail, userID, userPassword, listener)`]()
-[`PHPRequest(url, userID, userPW, gameName, gameID, gamePW, userCh, listener)`]()
+  [`PHPRequest(url, listener)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/PHPRequest.java#L73)
+[`PHPRequest(url, userID, listener)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/PHPRequest.java#L65)
+[`PHPRequest(url, userID, userPW, listener)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/PHPRequest.java#L56)
+[`PHPRequest(url, gameName, userID, userPW, listener)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/PHPRequest.java#L46)
+[`PHPRequest(url, userName, userPhone, userEmail, userID, userPassword, listener)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/PHPRequest.java#L34)
+[`PHPRequest(url, userID, userPW, gameName, gameID, gamePW, userCh, listener)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/PHPRequest.java#L20)
+[`PHPRequest(url, GameName, ItemName, ItemQuantity, ItemPrice, GameID, GameNickname, listener)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/PHPRequest.java#L80)
 
 * 변수
 ```java
@@ -95,7 +96,7 @@ private Map<String, String> map;
 ```
 * 메소드
 
-  [`getParams`]()
+  [`getParams`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/PHPRequest.java#L94)
 
 ### CheckableLinearLayout
 * 정의
@@ -104,7 +105,7 @@ private Map<String, String> map;
 
 * 선언
 
-  `None`
+  [`CheckableLinearLayout(Context context, AttributeSet attrs)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/CheckableLinearLayout.java#L17)
 
 * 변수
 ```java
@@ -112,10 +113,9 @@ private Map<String, String> map;
 ```
 
 * 메소드
-  [`CheckableLinearLayout(Context context, AttributeSet attrs)`]()
-[`isChecked()`]()
-[`toggle()`]()
-[`setChecked(boolean checked)`]()
+  [`isChecked()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/CheckableLinearLayout.java#L24)
+[`toggle()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/CheckableLinearLayout.java#L32)
+[`setChecked(boolean checked)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/CheckableLinearLayout.java#L40)
 
 ### ListViewAdapter
 * 정의
@@ -124,7 +124,7 @@ private Map<String, String> map;
 
 * 선언
 
-  [`ListViewAdapter()`]()
+  [`ListViewAdapter()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java#L26)
 
 * 변수
 ```java
@@ -138,15 +138,15 @@ ListViewItem listViewItem;
 
 * 메소드
 
-  [`getCount()`]()
-[`getView(int position, View convertView, ViewGroup parent)`]()
-[`getItemId(int position)`]()
-[`getItem(int position)`]()
-[`addItem(Drawable icon, String text, String msg)`]()
-[`getFilter()`]()
-[`publishResults(CharSequence constraint, FilterResults results)`]()
-[`addAuctionItem(Drawable icon, String text, String msg, String uninum, String regnum)`]()
-[`performFiltering(CharSequence constraint)`]()
+  [`getCount()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java#L32)
+[`getView(int position, View convertView, ViewGroup parent)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java#L38)
+[`getItemId(int position)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java#L66)
+[`getItem(int position)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java#L72)
+[`addItem(Drawable icon, String text, String msg)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java#L77)
+[`getFilter()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java#L89)
+[`publishResults(CharSequence constraint, FilterResults results)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java#L124)
+[`addAuctionItem(Drawable icon, String text, String msg, String uninum, String regnum)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java#L138)
+[`performFiltering(CharSequence constraint)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewAdapter.java#L100)
 
 ### ListViewItem
 * 정의
@@ -155,7 +155,7 @@ ListViewItem listViewItem;
 
 * 선언
 
-  [`ListViewItem()`]()
+  [`ListViewItem()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L5)
 
 * 변수
 ```java
@@ -169,18 +169,18 @@ private boolean isSelected; // 선택 부울
 
 * 메소드
 
-  [`setIcon(Drawable icon)`]()
-[`setText(String text)`]()
-[`setMassage(String massage)`]()
-[`setUninumber(String uninumber)`]()
-[`setRegnumber(String regnumber)`]()
-[`setSelected(boolean selected)`]()
-[`getIcon()`]()
-[`getText()`]()
-[`getMassage()`]()
-[`getUninumber()`]()
-[`getRegnumber()`]()
-[`getSelected()`]()
+  [`setIcon(Drawable icon)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L13)
+[`setText(String text)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L16)
+[`setMassage(String massage)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L19)
+[`setUninumber(String uninumber)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L22)
+[`setRegnumber(String regnumber)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L23)
+[`setSelected(boolean selected)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L24)
+[`getIcon()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L26)
+[`getText()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L29)
+[`getMassage()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L32)
+[`getUninumber()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L35)
+[`getRegnumber()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L36)
+[`getSelected()`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ListViewItem.java#L37)
 
 ### RecyclerViewDecoration
 * 정의
@@ -189,7 +189,7 @@ private boolean isSelected; // 선택 부울
 
 * 선언
 
-  [`RecyclerViewDecoration(int divHeight)`]()
+  [`RecyclerViewDecoration(int divHeight)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewDecoration.java#L16)
 
 * 변수
 ```java
@@ -197,7 +197,7 @@ private final int divHeight;        // 아이템 간의 간격
 ```
 
 * 메소드
-  [`getItemOffsets(@NonNull Rect outRect, @NonNull View view, @NonNull RecyclerView parent, @NonNull RecyclerView.State state)`]()
+  [`getItemOffsets(@NonNull Rect outRect, @NonNull View view, @NonNull RecyclerView parent, @NonNull RecyclerView.State state)`](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/RecyclerViewDecoration.java#L21)
 
 
 
