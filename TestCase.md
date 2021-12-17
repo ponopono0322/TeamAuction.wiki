@@ -546,3 +546,7 @@
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|None|Success|
 ---------------------------------------------
+
+## [DeleteScreenTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/DeleteScreenTest.pdf)
+## [FixScreenTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/FixScreenTest.pdf)
+## [SellingScreenTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/SellingScreenTest.pdf)
