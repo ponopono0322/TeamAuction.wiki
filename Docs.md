@@ -704,6 +704,39 @@ public void onResponse(String response) { // code... }
 
 ```
 
+### [ItemCheckScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/ItemCheckScreen.java)
+* 정의
+
+  `판매하려는 아이템 정보, 등록, 입력을 할 수 있다`
+
+* 변수
+```java
+private GameAccountInfo accountInfo;              // 계정 정보에 대한 객체
+private TextView UserCharName;                    // 유저 게임 닉네임 텍스트뷰
+private ImageButton backButton;                   // 뒤로가기 버튼
+private TextView money;                           // 유저 게임 돈 텍스트뷰
+private Button sellingbutton;                     // 판매하기 버튼
+ListView listview;                                // 리스트 뷰
+Intent account_info;                              // 로그인 계정 정보 받기
+Intent intent;                                    // Intent로 엑티비티 간 데이터 전송
+String purl;                                      // 통신할 php 주소
+PHPRequest validateRequest;                       // 데이터 전송을 위한 데이터 세팅
+RequestQueue queue;                               // 큐를 생성
+
+```
+
+* 기능
+```java
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+// onResponse 함수 재정의
+@Override
+public void onResponse(String response) { // code... }
+
+```
+
 ## Php
 
 ### [BuyItemInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/BuyItemInfo.php)
