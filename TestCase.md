@@ -1,5 +1,5 @@
 # *HOW TO READ..*
-## [테스트 클래스 이름]()
+## *[테스트 클래스 이름]()*
 *테스트 클래스 이름을 누르면 테스트 결과 페이지로 넘어갑니다*
 |Test Class Name|[테스트 클래스 이름]() *테스트 클래스 소스코드 파일로 넘어갑니다*|
 |:--------:|:--------|
@@ -76,7 +76,88 @@
 |:--------:|:--------:|:--------:|:--------:|
 |1|ButtonClick|None|Success|
 
-## MainLoginActivityTest
+## [MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/MainLoginActivityTest.pdf)
+
+|Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
+|:--------:|:--------|
+|Function|[LoginS](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L23)|
+|목적|로그인과 페이지 이동이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(문자열, 클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|"1", "1", ButtonClick|None|Success|
+
+|Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
+|:--------:|:--------|
+|Function|[LoginF1](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L34)|
+|목적|로그인과 페이지 이동이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(문자열, 클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|"10", "10", ButtonClick|Error|Success|
+
+|Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
+|:--------:|:--------|
+|Function|[LoginF2](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L46)|
+|목적|로그인과 페이지 이동이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(문자열, 클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|"1", "", ButtonClick|Error|Success|
+
+|Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
+|:--------:|:--------|
+|Function|[LoginF3](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L58)|
+|목적|로그인과 페이지 이동이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(문자열, 클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|"", "", ButtonClick|Error|Success|
+
+|Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
+|:--------:|:--------|
+|Function|[MissField](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L70)|
+|목적|로그인과 페이지 이동이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(문자열, 클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|ButtonClick|Error|Success|
+
+|Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
+|:--------:|:--------|
+|Function|[GoBack](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L76)|
+|목적|페이지 이동이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|ButtonClick|None|Success|
+
+|Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
+|:--------:|:--------|
+|Function|[GoSignup](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L81)|
+|목적|페이지 이동이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|ButtonClick|None|Success|
+
+|Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
+|:--------:|:--------|
+|Function|[GoPassword](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L86)|
+|목적|페이지 이동이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|ButtonClick|None|Success|
+
 ## MainSignupActivityTest
 ## MainPasswordActivityTest
 ## MainActivityTest
