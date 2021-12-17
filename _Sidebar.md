@@ -14,6 +14,6 @@
 - [Function](./Docs#Function)
 - [PHP](./Docs#PHP)
 
-# [TestCase](./TastCase)
+# [TestCase](./TestCase)
 - [Class](./TestCase#Class)
 - [Function](./TestCase#Function)
