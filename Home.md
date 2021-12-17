@@ -7,10 +7,9 @@ TeamAuction wiki
   - [wiki 작성하는 법](./HOW-TO-USE#wiki-작성하는-법)
 
 # Plan
-  - [프로젝트 요구사항서](./Plan#프로젝트-요구사항서)
-  - [프로젝트 UML](./Plan#프로젝트-UML)
-  - [프로젝트 인터페이스 설계](./Plan#프로젝트-인터페이스-설계)
-  - [프로젝트 Sudo code](./Plan#프로젝트-Sudo-code)
+  - [개발 계획서](./Plan#개발-계획서)
+  - [프로젝트 UML](./Plan#프로젝트-uml)
+  - [Project Algorithm](./Plan#Project-Algorithm)
 
 # Project Files
   - [Java Files](./Project-Files#Java-Files)
