@@ -90,7 +90,11 @@
 
   `경매장 아이템 판매등록 엑티비티`
 
-### 22. [PHPRequest](./Docs#PHPRequest)
+### 22. [ItemCheckScreen](./Docs#ItemCheckScreen)
+
+  `내 아이템 목록 엑티비티`
+
+### 23. [PHPRequest](./Docs#PHPRequest)
 
   `php 통신 시 전송 해시맵 설정 클래스`
 
@@ -147,13 +151,16 @@
 ### 17. [screen_selling](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/res/layout/screen_selling.xml)
   `SellingScreen`의 xml
 
-### 18. [color](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/res/values/colors.xml)
+### 18. [screen_check_item](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/res/layout/screen_check_item.xml)
+  `ItemCheckScreen`의 xml
+
+### 19. [color](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/res/values/colors.xml)
   `색코드 지정`
 
-### 19. [strings](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/res/values/strings.xml)
+### 20. [strings](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/res/values/strings.xml)
   `자주쓰는 문구 지정`
 
-### 20. [network_security_config](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/res/xml/network_security_config.xml)
+### 21. [network_security_config](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/res/xml/network_security_config.xml)
   `http 통신 제한 해제 xml`
 
 ## Php Files
