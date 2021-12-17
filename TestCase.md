@@ -545,8 +545,119 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|None|Success|
----------------------------------------------
 
 ## [DeleteScreenTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/DeleteScreenTest.pdf)
+
+|Test Class Name|[DeleteScreenTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/DeleteScreenTest.java)|
+|:--------:|:--------|
+|Function|[Cancel](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/DeleteScreenTest.java#L37)|
+|목적|입력이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+
 ## [FixScreenTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/FixScreenTest.pdf)
+
+|Test Class Name|[FixScreenTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/FixScreenTest.java)|
+|:--------:|:--------|
+|Function|[PriceBox](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/FixScreenTest.java#L37)|
+|목적|입력이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(문자열)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|"123"|"123"|Success|
+---------------------------------------------
+|Test Class Name|[FixScreenTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/FixScreenTest.java)|
+|:--------:|:--------|
+|Function|[QuantityBox](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/FixScreenTest.java#L43)|
+|목적|입력이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(문자열)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|"123"|"123"|Success|
+---------------------------------------------
+|Test Class Name|[FixScreenTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/FixScreenTest.java)|
+|:--------:|:--------|
+|Function|[QuantityBox](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/FixScreenTest.java#L49)|
+|목적|입력이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+
+## [ItemCheckScreen](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/ItemCheckScreen.pdf)
+|Test Class Name|[ItemCheckScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/ItemCheckScreen.java)|
+|:--------:|:--------|
+|Function|[GoBack](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/ItemCheckScreen.java#L41)|
+|목적|입력이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+---------------------------------------------
+|Test Class Name|[ItemCheckScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/ItemCheckScreen.java)|
+|:--------:|:--------|
+|Function|[ListCheck1](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/ItemCheckScreen.java#L47)|
+|목적|리스트 아이템 항목 입력이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+---------------------------------------------
+|Test Class Name|[ItemCheckScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/ItemCheckScreen.java)|
+|:--------:|:--------|
+|Function|[ButtonClick1](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/ItemCheckScreen.java#L53)|
+|목적|입력이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+---------------------------------------------
+|Test Class Name|[ItemCheckScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/ItemCheckScreen.java)|
+|:--------:|:--------|
+|Function|[DropButtonClick](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/ItemCheckScreen.java#L59)|
+|목적|입력이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+
 ## [SellingScreenTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/SellingScreenTest.pdf)
+|Test Class Name|[SellingScreenTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/SellingScreenTest.java)|
+|:--------:|:--------|
+|Function|[PriceBox](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/SellingScreenTest.java#L37)|
+|목적|입력이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(문자열)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|"123"|"123"|Success|
+---------------------------------------------
+|Test Class Name|[SellingScreenTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/SellingScreenTest.java)|
+|:--------:|:--------|
+|Function|[QuantityBox](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/SellingScreenTest.java#L43)|
+|목적|입력이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(문자열)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|"123"|"123"|Success|
+---------------------------------------------
+|Test Class Name|[SellingScreenTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/SellingScreenTest.java)|
+|:--------:|:--------|
+|Function|[Cancel](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/SellingScreenTest.java#L49)|
+|목적|입력이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(문자열)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
