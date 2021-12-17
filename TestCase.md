@@ -7,6 +7,9 @@
 |목적|*테스트 목적이 서술됩니다*|
 |테스트 조건|*테스트 조건이 서술됩니다*|
 
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|*번호*|*입력값*|*예상 출력값*|*실행결과*|
 
 # Class
 ## [GameAccountInfoTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/GameAccountInfoTest.pdf)
