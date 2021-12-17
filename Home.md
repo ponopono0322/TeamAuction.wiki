@@ -9,7 +9,7 @@ TeamAuction wiki
 # Plan
   - [개발 계획서](./Plan#개발-계획서)
   - [프로젝트 UML](./Plan#프로젝트-uml)
-  - [Project Algorithm](./Plan#Project-Algorithm)
+  - [Project Algorithm](./Plan#project-algorithm)
 
 # Project Files
   - [Java Files](./Project-Files#Java-Files)
