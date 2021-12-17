@@ -484,31 +484,76 @@ public void onBackPressed() { // code... }
 ### [AuctionScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/AuctionScreen.java)
 * 정의
 
-  `Document is not ready`
+  `경매 아이템 목록, 구입, 판매, 필터링, 내 아이템 목록, 로그아웃 버튼이 있다`
 
 * 변수
 ```java
-// code
+// 판매중인 아이템 화면 버튼, 내 아이템 화면 버튼, 구매하기 버튼
+private Button moveSellingButton, moveMyitemButton, buyingbutton;
+private ImageButton backButton;         // 뒤로가기 버튼
+private TextView UserCharName;          // 유저 게임 닉네임 텍스트뷰
+private GameAccountInfo accountInfo;    // 계정 정보에 대한 객체
+Intent account_info;                    // intent를 받아옴
+Intent intent;                          // Intent로 엑티비티 간 데이터 전송
+String purl;                            // 통신할 php 주소
+PHPRequest validateRequest;             // 데이터 전송을 위한 데이터 세팅
+RequestQueue queue;                     // 큐를 생성
 ```
 
 * 기능
 ```java
-// code
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+// onResponse 함수 재정의
+@Override
+public void onResponse(String response) { // code... }
+
+// afterTextChanged 함수 재정의
+@Override
+public void afterTextChanged(Editable edit) { // code.. }
+
+// beforeTextChanged 함수 재정의
+@Override
+public void beforeTextChanged(CharSequence s, int start, int count, int after) { // code.. }
+
+// onTextChanged 함수 재정의
+@Override
+public void onTextChanged(CharSequence s, int start, int before, int count) { // code.. }
 ```
 
 ### [BuyingScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/BuyingScreen.java)
 * 정의
 
-  `Document is not ready`
+  `원하는 수량을 입력하는 입력필드, 구입, 취소 버튼과 아이템에 대한 정보를 보여주는 텍스트 필드가 있다`
 
 * 변수
 ```java
-// code
+private EditText editTextquantity;              //수량을 입력할 수 있는 에티트 텍스트 뷰
+private GameAccountInfo accountInfo;            // 계정 정보에 대한 객체
+private TextView ItemName, ItemInfo, ItemPrice; // 아이템 이름, 정보, 가격이 들어갈 텍스트 뷰
+Button yes_btn, no_btn;                         // 확인, 취소 버튼
+Intent intent;                                  // 로그인 계정 정보 받기
+String Uninum;                                  //구매하려는 아이템의 Uninum 받아옴
+String Regnum;                                  //구매하려는 아이템의 Reginum 받아옴
+Intent account_info;                            // 로그인 계정 정보 받기
+String purl, purl2;                             // 통신할 php 주소
+PHPRequest validateRequest, validateRequest2;   // 데이터 전송을 위한 데이터 세팅
+RequestQueue queue, queue2;                     // 큐를 생성
+
 ```
 
 * 기능
 ```java
-// code
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+// onResponse 함수 재정의
+@Override
+public void onResponse(String response) { // code... }
+
 ```
 
 ### [DeleteScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/DeleteScreen.java)
