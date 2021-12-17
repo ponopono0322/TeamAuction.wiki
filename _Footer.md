@@ -1,1 +1,1 @@
-footer
+written by shin
