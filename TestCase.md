@@ -1,3 +1,13 @@
+# Example
+## [테스트 클래스 이름]()
+*테스트 클래스 이름을 누르면 테스트 결과 페이지로 넘어갑니다*
+|Test Class Name|[테스트 클래스 이름]() *테스트 클래스 소스코드 파일로 넘어갑니다*|
+|:--------:|:--------|
+|Function|[함수이름]() *해당 클래스 내에 정의된 소스코드 라인으로 이동합니다*|
+|목적|*테스트 목적이 서술됩니다*|
+|테스트 조건|*테스트 조건이 서술됩니다*|
+
+
 # Class
 ## [GameAccountInfoTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/GameAccountInfoTest.pdf)
 
