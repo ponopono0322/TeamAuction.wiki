@@ -152,3 +152,42 @@
 
 ## Php Files
 파일 이름을 누르면 해당 파일의 코드로 넘어갑니다
+
+### 1. [BuyItemInfo](./Docs#BuyItemInfo)
+  `구입시 아이템 정보를 가져오는 php`
+
+### 2. [CharacterList](./Docs#CharacterList)
+  `게임 로그인 후 캐릭터 정보를 가져오는 php`
+
+### 3. [CostInfo](./Docs#CostInfo)
+  `아이템 가격 정보를 가져오는 php`
+
+### 4. [GameAuction](./Docs#GameAuction)
+  `현재 경매장 정보를 가져오는 php`
+
+### 5. [GameList](./Docs#GameList)
+  `게임 목록 정보를 가져오는 php`
+
+### 6. [gamelogin](./Docs#gamelogin)
+  `게임 로그인 정보를 가져오는 php`
+
+### 7. [Login](./Docs#Login)
+  `계정 로그인 정보를 가져오는 php`
+
+### 8. [Money](./Docs#Money)
+  `보유 잔액 정보를 가져오는 php`
+
+### 9. [MyGameAndCharacter](./Docs#MyGameAndCharacter)
+  `캐릭터 선택정보를 계정 db에 등록하는 php`
+
+### 10. [MyGameList](./Docs#MyGameList)
+  `계정 연동된 정보를 가져오는 php`
+
+### 11. [Register](./Docs#Register)
+  `계정 등록을 수행하는 php`
+
+### 12. [SInfo](./Docs#SInfo)
+  `판매 아이템 정보를 가져오는 php`
+
+### 13. [UserValidate](./Docs#UserValidate)
+  `아이디 중복검사를 수행하는 php`
