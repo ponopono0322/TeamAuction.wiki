@@ -25,7 +25,7 @@
 |1|name1,name1,name1,name1,name1,name1|name1,name1,name1,name1,name1,name1|Success|
 |2|name2,name2,name2,name2,name2,name2|name2,name2,name2,name2,name2,name2|Success|
 |3|name3,name3,name3,name3,name3,name3|name3,name3,name3,name3,name3,name3|Success|
-
+---------------------------------------------
 |Test Class Name|[GameAccountInfoTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/test/java/com/example/teamauction/GameAccountInfoTest.java)|
 |:--------:|:--------|
 |Function|[ResetTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/test/java/com/example/teamauction/GameAccountInfoTest.java#L46)|
@@ -65,7 +65,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|ButtonClick|None|Success|
-
+---------------------------------------------
 |Test Class Name|[MainStartActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainStartActivityTest.java)|
 |:--------:|:--------|
 |Function|[GoSignupClick](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainStartActivityTest.java#L30)|
@@ -87,7 +87,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|"1", "1", ButtonClick|None|Success|
-
+---------------------------------------------
 |Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
 |:--------:|:--------|
 |Function|[LoginF1](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L34)|
@@ -97,7 +97,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|"10", "10", ButtonClick|Error|Success|
-
+---------------------------------------------
 |Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
 |:--------:|:--------|
 |Function|[LoginF2](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L46)|
@@ -107,7 +107,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|"1", "", ButtonClick|Error|Success|
-
+---------------------------------------------
 |Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
 |:--------:|:--------|
 |Function|[LoginF3](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L58)|
@@ -117,7 +117,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|"", "", ButtonClick|Error|Success|
-
+---------------------------------------------
 |Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
 |:--------:|:--------|
 |Function|[MissField](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L70)|
@@ -127,7 +127,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|ButtonClick|Error|Success|
-
+---------------------------------------------
 |Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
 |:--------:|:--------|
 |Function|[GoBack](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L76)|
@@ -137,7 +137,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|ButtonClick|None|Success|
-
+---------------------------------------------
 |Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
 |:--------:|:--------|
 |Function|[GoSignup](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L81)|
@@ -147,7 +147,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|ButtonClick|None|Success|
-
+---------------------------------------------
 |Test Class Name|[MainLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java)|
 |:--------:|:--------|
 |Function|[GoPassword](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainLoginActivityTest.java#L86)|
@@ -169,7 +169,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|"name", "010", "email", "id", "pw", "pw"|"name", "010", "email", "id", "pw", "pw"|Success|
-
+---------------------------------------------
 |Test Class Name|[MainSignupActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainSignupActivityTest.java)|
 |:--------:|:--------|
 |Function|[ButtonDIS](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainSignupActivityTest.java#L51)|
@@ -179,7 +179,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|"10"|Object enable|Success|
-
+---------------------------------------------
 |Test Class Name|[MainSignupActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainSignupActivityTest.java)|
 |:--------:|:--------|
 |Function|[ButtonON](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainSignupActivityTest.java#L64)|
@@ -189,7 +189,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|"1"|Object disable|Success|
-
+---------------------------------------------
 |Test Class Name|[MainSignupActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainSignupActivityTest.java)|
 |:--------:|:--------|
 |Function|[Login](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainSignupActivityTest.java#L77)|
@@ -199,7 +199,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|None|Success|
-
+---------------------------------------------
 |Test Class Name|[MainSignupActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainSignupActivityTest.java)|
 |:--------:|:--------|
 |Function|[GoBack](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainSignupActivityTest.java#L83)|
@@ -221,7 +221,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|"id"|"id"|Success|
-
+---------------------------------------------
 |Test Class Name|[MainPasswordActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainPasswordActivityTest.java)|
 |:--------:|:--------|
 |Function|[GoBack](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainPasswordActivityTest.java#L30)|
@@ -243,7 +243,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|None|Success|
-
+---------------------------------------------
 |Test Class Name|[MainActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainActivityTest.java)|
 |:--------:|:--------|
 |Function|[LogoutF](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainActivityTest.java#L49)|
@@ -253,7 +253,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|Error|Success|
-
+---------------------------------------------
 |Test Class Name|[MainActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainActivityTest.java)|
 |:--------:|:--------|
 |Function|[ListClick](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainActivityTest.java#L57)|
@@ -263,7 +263,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|None|Success|
-
+---------------------------------------------
 |Test Class Name|[MainActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainActivityTest.java)|
 |:--------:|:--------|
 |Function|[NewAccount](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainActivityTest.java#L65)|
@@ -285,7 +285,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|None|Success|
-
+---------------------------------------------
 |Test Class Name|[GameListActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java)|
 |:--------:|:--------|
 |Function|[ListCheck](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java#L44)|
@@ -295,7 +295,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|None|Success|
-
+---------------------------------------------
 |Test Class Name|[GameListActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java)|
 |:--------:|:--------|
 |Function|[ButtonClick1](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java#L50)|
@@ -305,7 +305,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|None|Success|
-
+---------------------------------------------
 |Test Class Name|[GameListActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java)|
 |:--------:|:--------|
 |Function|[ButtonClick2](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java#L56)|
@@ -327,7 +327,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|None|Success|
-
+---------------------------------------------
 |Test Class Name|[GameLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java)|
 |:--------:|:--------|
 |Function|[LoginF1](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java#L42)|
@@ -337,7 +337,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|Error|Success|
-
+---------------------------------------------
 |Test Class Name|[GameLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java)|
 |:--------:|:--------|
 |Function|[LoginF2](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java#L48)|
@@ -347,7 +347,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|"10", "10", Button Click|Error|Success|
-
+---------------------------------------------
 |Test Class Name|[GameLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java)|
 |:--------:|:--------|
 |Function|[LoginF3](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java#L61)|
@@ -357,7 +357,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|"10", "", Button Click|Error|Success|
-
+---------------------------------------------
 |Test Class Name|[GameLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java)|
 |:--------:|:--------|
 |Function|[LoginS](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java#L74)|
@@ -379,7 +379,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|None|Success|
-
+---------------------------------------------
 |Test Class Name|[GameChActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java)|
 |:--------:|:--------|
 |Function|[ListCheck1](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java#L46)|
@@ -389,7 +389,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|None|Success|
-
+---------------------------------------------
 |Test Class Name|[GameChActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java)|
 |:--------:|:--------|
 |Function|[ListCheck2](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java#L52)|
@@ -399,7 +399,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|None|Success|
-
+---------------------------------------------
 |Test Class Name|[GameChActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java)|
 |:--------:|:--------|
 |Function|[ButtonClick1](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java#L58)|
@@ -409,7 +409,7 @@
 |단계|입력값|예상 출력값|실행결과|
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|Error|Success|
-
+---------------------------------------------
 |Test Class Name|[GameChActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java)|
 |:--------:|:--------|
 |Function|[ButtonClick2](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java#L64)|
