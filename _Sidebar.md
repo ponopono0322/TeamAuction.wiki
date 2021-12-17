@@ -1,4 +1,4 @@
-# [Home](#Home)
+# [Home](./Home)
 # [Plan](./Plan)
 - [개발 계획서](./Plan#개발-계획서)
 - [프로젝트 UML](./Plan#프로젝트-uml)
