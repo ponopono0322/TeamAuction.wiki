@@ -559,16 +559,30 @@ public void onResponse(String response) { // code... }
 ### [DeleteScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/DeleteScreen.java)
 * 정의
 
-  `Document is not ready`
+  `삭제할 아이템 정보 텍스트, 버튼이 있다`
 
 * 변수
 ```java
-// code
+private GameAccountInfo accountInfo;                              // 계정 정보에 대한 객체
+private TextView ItemName, ItemInfo, ItemPrice, ItemQuen;         // 아이템 이름, 정보, 가격, 수량이 들어갈 텍스트 뷰
+Button yes_btn, no_btn;                                           // 확인, 취소 버튼
+String myGameName;                                                // 게임 이름 정보 가져오기
+String myCharName;                                                // 게임 캐릭터 닉네임 정보 가져오기
+String purl, purl2, purl3;                                        // 통신할 php 주소
+PHPRequest validateRequest, validateRequest2, validateRequest3;   // 데이터 전송을 위한 데이터 세팅
+RequestQueue queue, queue2, queue3;                               // 큐를 생성
 ```
 
 * 기능
 ```java
-// code
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+// onResponse 함수 재정의
+@Override
+public void onResponse(String response) { // code... }
+
 ```
 
 ### [FixScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/FixScreen.java)
@@ -578,42 +592,94 @@ public void onResponse(String response) { // code... }
 
 * 변수
 ```java
-// code
+private EditText editTextcost, editTextquantity;   //가격, 수량을 입력할 수 있는 에티트 텍스트 뷰
+private GameAccountInfo accountInfo;               // 계정 정보에 대한 객체
+private TextView ItemName, ItemInfo;               // 아이템 이름, 정보가 들어갈 텍스트 뷰
+Button yes_btn, no_btn;                            // 확인, 취소 버튼
+String myGameName;                                 // 게임 이름 정보 가져오기
+String myCharName;                                 // 게임 캐릭터 닉네임 정보 가져오기
+String Uninum;                                     //구매하려는 아이템의 Uninum 받아옴
+String Regnum;                                     //구매하려는 아이템의 Reginum 받아옴
+Intent account_info;                               // intent를 받아옴
+Intent intent;                                     // Intent로 엑티비티 간 데이터 전송
+String purl, purl2, purl3;                         // 통신할 php 주소
+PHPRequest validateRequest;                        // 데이터 전송을 위한 데이터 세팅
+RequestQueue queue, queue2, queue3;                // 큐를 생성
 ```
 
 * 기능
 ```java
-// code
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+// onResponse 함수 재정의
+@Override
+public void onResponse(String response) { // code... }
+
 ```
 
 ### [SellingItemScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/SellingItemScreen.java)
 * 정의
 
-  `Document is not ready`
+  `나의 경매 아이템 목록이 나오는 리스트뷰, 삭제버튼, 내 잔고 금액을 보여주는 텍스트가 있다`
 
 * 변수
 ```java
-// code
+private GameAccountInfo accountInfo;    // 계정 정보에 대한 객체
+private TextView UserCharName;          // 유저 게임 닉네임 텍스트뷰
+private ImageButton backButton;         // 뒤로가기 버튼
+private TextView money;                 // 유저 게임 돈 텍스트뷰
+ListViewAdapter adapter;                // 어뎁터 선언
+Intent account_info;                    // 로그인 계정 정보 받기
+Intent intent;                          // Intent로 엑티비티 간 데이터 전송
+String purl;                            // 통신할 php 주소
+PHPRequest validateRequest;             // 데이터 전송을 위한 데이터 세팅
+RequestQueue queue;                     // 큐를 생성
+Button fixingbutton, dropingbutton;     // 수정, 삭제 버튼
 ```
 
 * 기능
 ```java
-// code
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+// onResponse 함수 재정의
+@Override
+public void onResponse(String response) { // code... }
+
 ```
 
 ### [SellingScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/SellingScreen.java)
 * 정의
 
-  `Document is not ready`
+  `판매하려는 아이템 정보, 등록, 입력을 할 수 있다`
 
 * 변수
 ```java
-// code
+private EditText editTextcost, editTextquantity;  //가격, 수량을 입력할 수 있는 에티트 텍스트 뷰
+private GameAccountInfo accountInfo;              // 계정 정보에 대한 객체
+private TextView ItemName, ItemInfo;              // 아이템 이름, 정보가 들어갈 텍스트 뷰
+Button yes_btn, no_btn;                           // 확인, 취소 버튼
+Intent account_info;                              // 로그인 계정 정보 받기
+Intent intent;                                    // Intent로 엑티비티 간 데이터 전송
+String purl;                                      // 통신할 php 주소
+PHPRequest validateRequest;                       // 데이터 전송을 위한 데이터 세팅
+RequestQueue queue;                               // 큐를 생성
+
 ```
 
 * 기능
 ```java
-// code
+// 버튼 작동에 관한 함수 재정의
+@Override
+public void onClick(View view) { // code... }
+
+// onResponse 함수 재정의
+@Override
+public void onResponse(String response) { // code... }
+
 ```
 
 ## Php
