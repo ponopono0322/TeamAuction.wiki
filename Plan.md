@@ -15,7 +15,7 @@
 |번호|구현 이미지|구현 내용|번호|구현 이미지|구현 내용|
 |:-:|:------:|:-----|:-:|:------:|:-----|
 |1|![첫화면](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639403564.png)|앱 실행시 나오는 첫 화면입니다.<br>이미 회원이라면 로그인을 할 수 있는 화면으로, 가입하지 않은 고객은 회원가입을 할 수 있는 화면으로 이동 가능하게 하는 버튼 2개가 있습니다.|2|![회원가입](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639452088.png)|계정이 없는 고객이 새 계정을 만들 수 있는 화면입니다.<br>회원가입을 위해 필요한 필수항목으로 아이디, 비밀번호, 전화번호, 이메일주소가 있습니다.<br>아이디 중복을 방지하기 위해 아이디 중복검사를 필수로 진행해야하며, 사용가능한 아이디인 경우 변경 불가능하도록 설계했습니다.<br>또한 터치 실수로 잘못 들어온 경우 뒤로가기 버튼이나 로그인 페이지로 넘어갈 수 있는 텍스트 문구를 터치하면 바로 넘어갈 수 있도록 구성했습니다.|
-|3|![로그인화면](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639452081.png)|로그인을 할 수 있는 화면입니다.<br>계정 아이디와 비밀번호를 입력하고 로그인버튼을 누르게 되면 서버와 통신하게 됩니다.<br>이 때, 아이디 입력필드가 비어있거나 비밀번호가 잘못 입력된 경우, 사용자에게 알림(토스트) 메세지를 띄워주어 현재 상태를 알려줍니다.<br>정상적으로 로그인이 되었다면 연동된 계정목록을 보여주는 메인 페이지로 넘어갑니다.<br>만약 자신의 계정 비밀번호가 기억나지 않거나, 회원가입을 하지 않은 고객이 현재 화면에 있는 경우, 바로 이동할 수 있는 링크를 제공하여 유저 편의성을 높였습니다.|4|![비밀번호찾기]()|비밀번호가 기억나지 않는 경우 현재화면에서 비밀번호를 재발급 받을 수 있습니다.<br> 실제로 이메일을 제공하는 서비스를 구축하지 않았기 때문에 실제로 데이터가 전송되진 않습니다.<br>뒤로가기 버튼을 구성하여 사용자가 잘못 진입했을 경우를 대응했습니다.|
+|3|![로그인화면](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639452081.png)|로그인을 할 수 있는 화면입니다.<br>계정 아이디와 비밀번호를 입력하고 로그인버튼을 누르게 되면 서버와 통신하게 됩니다.<br>이 때, 아이디 입력필드가 비어있거나 비밀번호가 잘못 입력된 경우, 사용자에게 알림(토스트) 메세지를 띄워주어 현재 상태를 알려줍니다.<br>정상적으로 로그인이 되었다면 연동된 계정목록을 보여주는 메인 페이지로 넘어갑니다.<br>만약 자신의 계정 비밀번호가 기억나지 않거나, 회원가입을 하지 않은 고객이 현재 화면에 있는 경우, 바로 이동할 수 있는 링크를 제공하여 유저 편의성을 높였습니다.|4|![비밀번호찾기](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639759542.png)|비밀번호가 기억나지 않는 경우 현재화면에서 비밀번호를 재발급 받을 수 있습니다.<br> 실제로 이메일을 제공하는 서비스를 구축하지 않았기 때문에 실제로 데이터가 전송되진 않습니다.<br>뒤로가기 버튼을 구성하여 사용자가 잘못 진입했을 경우를 대응했습니다.|
 |5|![메인화면](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639452413.png)|메인화면에서는 연동된 계정을 보여주는 리스트뷰와 뒤로가기(로그아웃), 계정추가, 계정접속 버튼으로 구성되어 있습니다.<br>계정을 추가하고 싶다면 계정추가 버튼을 눌러 추가적인 작업을 수행할 수 있고, 계정을 삭제하고 싶다면 리스트뷰 내에 있는 X버튼을 눌러 삭제를 할 수 있습니다.<br>연동된 계정을 접속하고 싶다면 접속버튼을 눌러 경매장 서비스를 이용할 수 있습니다.<br>만약 로그아웃을 진행하고 싶다면 뒤로가기 버튼을 눌러 접속을 취소할 수 있습니다.|6|![게임목록](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639452416.png)|해당 화면에서는 서비스를 연동할 수 있는 게임 목록이 나옵니다.<br>연동 가능한 목록 역시 데이터베이스 상에 존재하므로 통신을 하게 됩니다. 목록이 나온 후에는 사용자가 진행하거나(로그인) 취소(뒤로가기) 할 수 있습니다.|
 |7|![게임사로그인](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639452420.png)|해당 화면에서는 게임사 로그인을 진행할 수 있습니다.<br>사용자의 인식을 위해 자신이 접속하려는 게임이 어떤 것인지 로그인 문구 옆에 게임 이름을 제공하였습니다.<br>계정 로그인과 마찬가지로 로그인에 필요한 입력필드(아이디, 비밀번호)를 제대로 입력하지 않으면 상태 메세지와 함께 다음 화면(캐릭터 선택) 화면으로 넘어가지 않습니다.<br>로그인에 성공한 경우는 캐릭터 선택을 할 수 있는 페이지로 넘어갑니다.|8|![캐릭터선택](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639452428.png)|해당 화면에서는 계정 연동이 가능한 캐릭터 목록이 리스트뷰 형태로 제공됩니다. <br>기 연동된 목록도 같이 나오나, 실제 데이터베이스 상에는 등록이 되지 않습니다.<br>계정 연동을 원하는 경우 리스트 항목을 선택하고 버튼을 누르면 연동됩니다. 취소를 원하는 경우, 뒤로가기 버튼을 통해 취소가 가능합니다.|
 
@@ -28,7 +28,7 @@ button1.click(){ moveLogin(); }   // 로그인 화면으로 전환
 button2.click(){ moveSignup(); }  // 회원가입 화면으로 전환
 ```
 #### Flowchart
-![MainStartActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainStartActivity.png)
+![MainStartActivity](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/MainStartActivity.png)
 
 
 ### [MainLoginActivity](./Docs#MainLoginActivity)
@@ -52,7 +52,7 @@ button3.click(){ movePassword(); }               // 비밀번호 찾기 화면�
 button4.click(){ moveBack(); }                   // 뒤로가기
 ```
 #### Flowchart
-![MainLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainLoginActivity.png)
+![MainLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/MainLoginActivity.png)
 
 
 ### [MainSignupActivity](./Docs#MainSignupActivity)
@@ -99,7 +99,7 @@ button4.click(){ moveBack(); }                   // 이전 화면으로 전환
 
 ```
 #### Flowchart
-![MainSignupActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainSignupActivity.png)
+![MainSignupActivity](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/MainSignupActivity.png)
 
 
 ### [MainPasswordActivity](./Docs#MainPasswordActivity)
@@ -145,7 +145,7 @@ button3.click() {                    // 뒤로가기 버튼을 누르면
 }
 ```
 #### Flowchart
-![MainActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/MainActivity.png)
+![MainActivity](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/MainActivity.png)
 
 
 ### [GameListActivity](./Docs#GameListActivity)
@@ -158,7 +158,7 @@ button1.click() { moveGameLogin(); }   // 게임사 로그인페이지로 이동
 button2.click() { moveBack(); }        // 뒤로가기
 ```
 #### Flowchart
-![GameListActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameListActivity.png)
+![GameListActivity](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/GameListActivity.png)
 
 
 ### [GameLoginActivity](./Docs#GameLoginActivity)
@@ -182,7 +182,7 @@ button1.click(){
 button2.click(){ moveBack(); }                   // 뒤로가기
 ```
 #### Flowchart
-![GameLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameLoginActivity.png)
+![GameLoginActivity](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/GameLoginActivity.png)
 
 
 ### [GameChActivity](./Docs#GameChActivity)
@@ -205,4 +205,4 @@ button1.click() {                   // 캐릭터 선택 버튼을 눌렀을 때
 button2.click() { moveBack(); }     // 뒤로가기
 ```
 #### Flowchart
-![GameChActivity](https://github.com/ponopono0322/TeamAuction/blob/shin/design/algo/GameChActivity.png)
+![GameChActivity](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/GameChActivity.png)
