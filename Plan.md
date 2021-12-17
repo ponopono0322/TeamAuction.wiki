@@ -237,15 +237,15 @@ button2.click(){ moveBack(); }                  // 취소하기
 ![BuyingScreen]()
 
 
-### [SellingScreen](./Docs#SellingScreen)
+### [SellingItemScreen](./Docs#SellingItemScreen)
 #### Sudocode
 ```
 Button button1, button2, button3;             // 뒤로가기, 삭제하기, 수정하기 버튼
 Listview view1;                               // 판매중인 아이템을 보여주는 리스트뷰
 view1.show();                                 // 리스트뷰에 연동된 판매중인 아이템 목록들을 보여줌
 button1.click(){ moveBack(); }                // 뒤로가기
-button2.click(){ moveBuyingScreen(); }        //  삭제하기 화면으로 이동
-button3.click(){ moveSellingItemScreen(); }   //  수정하기 화면으로 이동
+button2.click(){ moveBuyingScreen(); }        // 삭제하기 화면으로 이동
+button3.click(){ moveSellingItemScreen(); }   // 수정하기 화면으로 이동
 ```
 #### Flowchart
 ![SellingScreen]()
