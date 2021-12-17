@@ -208,3 +208,92 @@ button2.click() { moveBack(); }     // 뒤로가기
 ```
 #### Flowchart
 ![GameChActivity](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/GameChActivity.png)
+
+
+### [AuctionScreen](./Docs#AuctionScreen)
+#### Sudocode
+```
+Button button1, button2, button3, button4;   // 뒤로가기, 구매하기, 판매중, 내 아이템 버튼
+Text text1;                                  // 경매장 검색 입력필드
+Listview view1;                              // 경매장에서 판매하는 아이템을 보여주는 리스트뷰
+view1.show();                                // 리스트뷰에 연동된 경매장 목록들을 보여줌
+button1.click(){ moveBack(); }               // 뒤로가기
+button2.click(){ moveBuyingScreen(); }       //  구매하기 화면으로 이동
+button3.click(){ moveSellingItemScreen(); }  //  판매중 화면으로 이동
+button4.click(){ moveItemCheckScreen(); }    //  내 아이템 화면으로 이동
+```
+#### Flowchart
+![AuctionScreen]()
+
+### [BuyingScreen](./Docs#BuyingScreen)
+#### Sudocode
+```
+Button button1, button2                         // 구매, 취소 버튼
+Text text1;                                     // 수량 입력필드
+button1.click(){ buy(); }                       // 구매하기  
+button2.click(){ moveBack(); }                  // 취소하기
+```
+#### Flowchart
+![BuyingScreen]()
+
+
+### [SellingScreen](./Docs#SellingScreen)
+#### Sudocode
+```
+Button button1, button2, button3;             // 뒤로가기, 삭제하기, 수정하기 버튼
+Listview view1;                               // 판매중인 아이템을 보여주는 리스트뷰
+view1.show();                                 // 리스트뷰에 연동된 판매중인 아이템 목록들을 보여줌
+button1.click(){ moveBack(); }                // 뒤로가기
+button2.click(){ moveBuyingScreen(); }        //  삭제하기 화면으로 이동
+button3.click(){ moveSellingItemScreen(); }   //  수정하기 화면으로 이동
+```
+#### Flowchart
+![SellingScreen]()
+
+
+### [DeleteScreen](./Docs#DeleteScreen)
+#### Sudocode
+```
+Button button1, button2                         // 삭제, 취소 버튼
+button1.click(){ delete(); }                    // 삭제하기  
+button2.click(){ moveBack(); }                  // 취소하기
+```
+#### Flowchart
+![DeleteScreen]()
+
+
+### [FixScreen](./Docs#FixScreen)
+#### Sudocode
+```
+Button button1, button2                         // 삭제, 취소 버튼
+Text text1, text2;                              // 수량,가격 입력필드
+button1.click(){ fix(); }                       // 수정하기
+button2.click(){ moveBack(); }                  // 취소하기
+```
+#### Flowchart
+![FixScreen]()
+
+
+### [ItemCheckScreen](./Docs#ItemCheckScreen)
+#### Sudocode
+```
+Button button1, button2;                          // 뒤로가기, 판매하기 버튼
+Listview view1;                                   // 내 아이템을 보여주는 리스트뷰
+view1.show();                                     // 리스트뷰에 내 아이템 목록들을 보여줌
+button1.click(){ moveBack(); }                    // 뒤로가기
+button2.click(){ moveSellingScreen(); }           // 판매하기 화면으로 이동
+```
+#### Flowchart
+![ItemCheckScreen]()
+
+
+### [SellingScreen](./Docs#SellingScreen)
+#### Sudocode
+```
+Button button1, button2                         // 판매, 취소 버튼
+Text text1, text2;                              // 수량,가격 입력필드
+button1.click(){ sell(); }                      // 판매하기
+button2.click(){ moveBack(); }                  // 취소하기
+```
+#### Flowchart
+![SellingScreen]()
