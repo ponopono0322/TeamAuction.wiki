@@ -274,6 +274,98 @@
 |:--------:|:--------:|:--------:|:--------:|
 |1|Button Click|None|Success|
 
-## GameListActivityTest
-## GameLoginActivityTest
+## [GameListActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/GameListActivityTest.pdf)
+
+|Test Class Name|[GameListActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java)|
+|:--------:|:--------|
+|Function|[GoBack](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java#L38)|
+|목적|페이지 이동이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+
+|Test Class Name|[GameListActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java)|
+|:--------:|:--------|
+|Function|[ListCheck](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java#L44)|
+|목적|리스트 항목 클릭이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+
+|Test Class Name|[GameListActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java)|
+|:--------:|:--------|
+|Function|[ButtonClick1](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java#L50)|
+|목적|리스트 항목 클릭이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+
+|Test Class Name|[GameListActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java)|
+|:--------:|:--------|
+|Function|[ButtonClick2](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameListActivityTest.java#L56)|
+|목적|리스트 항목 클릭이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+
+## [GameLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/GameLoginActivityTest.pdf)
+
+|Test Class Name|[GameLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java)|
+|:--------:|:--------|
+|Function|[GoBack](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java#L37)|
+|목적|페이지 이동이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+
+|Test Class Name|[GameLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java)|
+|:--------:|:--------|
+|Function|[LoginF1](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java#L42)|
+|목적|로그인이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|Error|Success|
+
+|Test Class Name|[GameLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java)|
+|:--------:|:--------|
+|Function|[LoginF2](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java#L48)|
+|목적|로그인이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(문자열, 클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|"10", "10", Button Click|Error|Success|
+
+|Test Class Name|[GameLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java)|
+|:--------:|:--------|
+|Function|[LoginF3](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java#L61)|
+|목적|로그인이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(문자열, 클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|"10", "", Button Click|Error|Success|
+
+|Test Class Name|[GameLoginActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java)|
+|:--------:|:--------|
+|Function|[LoginS](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameLoginActivityTest.java#L74)|
+|목적|로그인이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(문자열, 클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|"8", "8", Button Click|None|Success|
+
 ## GameChActivityTest
