@@ -1,3 +1,9 @@
+# *HOW TO READ..*
+## *파일 유형별로 정의됩니다*
+### *[파일 이름]() 파일 세부 정보가 링크되어 있습니다* 
+
+  `파일에 대한 짧은 기술`
+
 ## Java Files
 파일 이름을 누르면 해당 파일의 문서로 이동합니다
 ### 1. [MainStartActivity](./Docs#MainStartActivity)
