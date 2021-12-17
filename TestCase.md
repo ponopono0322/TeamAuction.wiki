@@ -1,9 +1,9 @@
 # Class
-## GameAccountInfoTest
+## [GameAccountInfoTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/GameAccountInfoTest.pdf)
 
-|Test Class Name|[GameAccountInfoTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/GameAccountInfoTest.pdf)|
+|Test Class Name|[GameAccountInfoTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/test/java/com/example/teamauction/GameAccountInfoTest.java)|
 |:--------:|:--------|
-|Function|NameTest|
+|Function|[NameTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/test/java/com/example/teamauction/GameAccountInfoTest.java#L27)|
 |목적|데이터 저장과 출력이 올바르게 이뤄지는 지 확인|
 |테스트 조건|입력 데이터(문자열)을 입력함|
 
@@ -13,9 +13,9 @@
 |2|name2,name2,name2,name2,name2,name2|name2,name2,name2,name2,name2,name2|Success|
 |3|name3,name3,name3,name3,name3,name3|name3,name3,name3,name3,name3,name3|Success|
 
-|Test Class Name|[GameAccountInfoTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/GameAccountInfoTest.pdf)|
+|Test Class Name|[GameAccountInfoTest]((https://github.com/ponopono0322/TeamAuction/blob/master/app/src/test/java/com/example/teamauction/GameAccountInfoTest.java))|
 |:--------:|:--------|
-|Function|ResetTest|
+|Function|[ResetTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/test/java/com/example/teamauction/GameAccountInfoTest.java#L46)|
 |목적|데이터 초기화가 정상적으로 이뤄지는 지 확인|
 |테스트 조건|입력 데이터(문자열)을 입력함|
 
@@ -25,11 +25,11 @@
 |2|name2, name2, name2, name2, name2, name2|name2, name2,"","","",""|Success|
 |3|name3, name3, name3, name3, name3, name3|name3, name3,"","","",""|Success|
 
-## ListViewItemTest
+## [ListViewItemTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/ListViewItemTest.pdf)
 
-|Test Class Name|[ListViewItemTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/ListViewItemTest.pdf)|
+|Test Class Name|[ListViewItemTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/test/java/com/example/teamauction/ListViewItemTest.java)|
 |:--------:|:--------|
-|Function|CheckData|
+|Function|[CheckData](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/test/java/com/example/teamauction/ListViewItemTest.java#L25)|
 |목적|데이터 저장과 출력이 올바르게 이뤄지는 지 확인|
 |테스트 조건|입력 데이터(문자열, 부울)을 입력함|
 
@@ -41,11 +41,11 @@
 
 # Function
 
-## MainStartActivityTest
+## MainStartActivityTest(https://github.com/ponopono0322/TeamAuction/blob/master/design/test/MainStartActivityTest.pdf)
 
-|Test Class Name|[MainStartActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/MainStartActivityTest.pdf)|
+|Test Class Name|[MainStartActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainStartActivityTest.java)|
 |:--------:|:--------|
-|Function|GoLoginClick|
+|Function|[GoLoginClick](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainStartActivityTest.java#L24)|
 |목적|페이지 이동이 정상적으로 이뤄지는지 확인|
 |테스트 조건|입력 데이터(클릭)을 입력함|
 
@@ -53,9 +53,9 @@
 |:--------:|:--------:|:--------:|:--------:|
 |1|ButtonClick|None|Success|
 
-|Test Class Name|[MainStartActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/MainStartActivityTest.pdf)|
+|Test Class Name|[MainStartActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainStartActivityTest.java)|
 |:--------:|:--------|
-|Function|GoSignupClick|
+|Function|[GoSignupClick](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainStartActivityTest.java#L30)|
 |목적|페이지 이동이 정상적으로 이뤄지는지 확인|
 |테스트 조건|입력 데이터(클릭)을 입력함|
 
