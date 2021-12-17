@@ -588,18 +588,18 @@ public void onResponse(String response) { // code... }
 ### [FixScreen](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/FixScreen.java)
 * 정의
 
-  `Document is not ready`
+  `판매중인 아이템 정보를 보여주는 텍스트와 수정 버튼, 수량 조정 입력필드가 있다`
 
 * 변수
 ```java
-private EditText editTextcost, editTextquantity;   //가격, 수량을 입력할 수 있는 에티트 텍스트 뷰
+private EditText editTextcost, editTextquantity;   // 가격, 수량을 입력할 수 있는 에티트 텍스트 뷰
 private GameAccountInfo accountInfo;               // 계정 정보에 대한 객체
 private TextView ItemName, ItemInfo;               // 아이템 이름, 정보가 들어갈 텍스트 뷰
 Button yes_btn, no_btn;                            // 확인, 취소 버튼
 String myGameName;                                 // 게임 이름 정보 가져오기
 String myCharName;                                 // 게임 캐릭터 닉네임 정보 가져오기
-String Uninum;                                     //구매하려는 아이템의 Uninum 받아옴
-String Regnum;                                     //구매하려는 아이템의 Reginum 받아옴
+String Uninum;                                     // 구매하려는 아이템의 Uninum 받아옴
+String Regnum;                                     // 구매하려는 아이템의 Reginum 받아옴
 Intent account_info;                               // intent를 받아옴
 Intent intent;                                     // Intent로 엑티비티 간 데이터 전송
 String purl, purl2, purl3;                         // 통신할 php 주소
@@ -658,7 +658,7 @@ public void onResponse(String response) { // code... }
 
 * 변수
 ```java
-private EditText editTextcost, editTextquantity;  //가격, 수량을 입력할 수 있는 에티트 텍스트 뷰
+private EditText editTextcost, editTextquantity;  // 가격, 수량을 입력할 수 있는 에티트 텍스트 뷰
 private GameAccountInfo accountInfo;              // 계정 정보에 대한 객체
 private TextView ItemName, ItemInfo;              // 아이템 이름, 정보가 들어갈 텍스트 뷰
 Button yes_btn, no_btn;                           // 확인, 취소 버튼
@@ -684,6 +684,19 @@ public void onResponse(String response) { // code... }
 
 ## Php
 
+### [BuyItemInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/BuyItemInfo.php)
+### [CharacterList](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/CharacterList.php)
+### [CostInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/CostInfo.php)
+### [GameAuction](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/GameAuction.php)
+### [GameList](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/GameList.php)
+### [gamelogin](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/gamelogin.php)
+### [Login](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/Login.php)
+### [Money](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/Money.php)
+### [MyGameAndCharacter](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/MyGameAndCharacter.php)
+### [MyGameList](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/MyGameList.php)
+### [Register](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/Register.php)
+### [SInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/SInfo.php)
+### [UserValidate](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/UserValidate.php)
 
 
 
