@@ -23,7 +23,7 @@
 |2|name2,name2,name2,name2,name2,name2|name2,name2,name2,name2,name2,name2|Success|
 |3|name3,name3,name3,name3,name3,name3|name3,name3,name3,name3,name3,name3|Success|
 
-|Test Class Name|[GameAccountInfoTest]((https://github.com/ponopono0322/TeamAuction/blob/master/app/src/test/java/com/example/teamauction/GameAccountInfoTest.java))|
+|Test Class Name|[GameAccountInfoTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/test/java/com/example/teamauction/GameAccountInfoTest.java)|
 |:--------:|:--------|
 |Function|[ResetTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/test/java/com/example/teamauction/GameAccountInfoTest.java#L46)|
 |목적|데이터 초기화가 정상적으로 이뤄지는 지 확인|
@@ -51,7 +51,7 @@
 
 # Function
 
-## MainStartActivityTest(https://github.com/ponopono0322/TeamAuction/blob/master/design/test/MainStartActivityTest.pdf)
+## [MainStartActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/MainStartActivityTest.pdf)
 
 |Test Class Name|[MainStartActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/MainStartActivityTest.java)|
 |:--------:|:--------|
