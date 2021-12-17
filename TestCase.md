@@ -368,4 +368,54 @@
 |:--------:|:--------:|:--------:|:--------:|
 |1|"8", "8", Button Click|None|Success|
 
-## GameChActivityTest
+## [GameChActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/design/test/GameChActivityTest.pdf)
+
+|Test Class Name|[GameChActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java)|
+|:--------:|:--------|
+|Function|[GoBack](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java#L40)|
+|목적|페이지 이동이 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+
+|Test Class Name|[GameChActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java)|
+|:--------:|:--------|
+|Function|[ListCheck1](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java#L46)|
+|목적|리스트 아이템 터치 이벤트가 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+
+|Test Class Name|[GameChActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java)|
+|:--------:|:--------|
+|Function|[ListCheck2](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java#L52)|
+|목적|리스트 아이템 터치 이벤트가 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
+
+|Test Class Name|[GameChActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java)|
+|:--------:|:--------|
+|Function|[ButtonClick1](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java#L58)|
+|목적|버튼 이벤트가 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|Error|Success|
+
+|Test Class Name|[GameChActivityTest](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java)|
+|:--------:|:--------|
+|Function|[ButtonClick2](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/androidTest/java/com/example/teamauction/GameChActivityTest.java#L64)|
+|목적|버튼 이벤트가 정상적으로 이뤄지는지 확인|
+|테스트 조건|입력 데이터(클릭)을 입력함|
+
+|단계|입력값|예상 출력값|실행결과|
+|:--------:|:--------:|:--------:|:--------:|
+|1|Button Click|None|Success|
