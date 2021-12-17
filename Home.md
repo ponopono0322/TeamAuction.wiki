@@ -22,6 +22,6 @@ TeamAuction wiki
   - [Function](./Docs#Function)
   - [PHP](./Docs#PHP)
 
-# 프로젝트 수정
-  - [pull request 기록](https://github.com/ponopono0322/TeamAuction/pulls)
-  - [branch 기록](https://github.com/ponopono0322/TeamAuction/network)
+# TestCase
+  - [Class](./TestCase#Class)
+  - [Function](./TestCase#Function)
