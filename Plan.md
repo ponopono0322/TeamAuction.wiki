@@ -248,7 +248,7 @@ button2.click(){ moveBuyingScreen(); }        // 삭제하기 화면으로 이�
 button3.click(){ moveSellingItemScreen(); }   // 수정하기 화면으로 이동
 ```
 #### Flowchart
-![SellingScreen](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/SellingScreen.png)
+![SellingItemScreen](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/SellingItemScreen.png)
 
 
 ### [DeleteScreen](./Docs#DeleteScreen)
