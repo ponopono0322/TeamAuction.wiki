@@ -218,12 +218,12 @@ Text text1;                                  // 경매장 검색 입력필드
 Listview view1;                              // 경매장에서 판매하는 아이템을 보여주는 리스트뷰
 view1.show();                                // 리스트뷰에 연동된 경매장 목록들을 보여줌
 button1.click(){ moveBack(); }               // 뒤로가기
-button2.click(){ moveBuyingScreen(); }       //  구매하기 화면으로 이동
-button3.click(){ moveSellingItemScreen(); }  //  판매중 화면으로 이동
-button4.click(){ moveItemCheckScreen(); }    //  내 아이템 화면으로 이동
+button2.click(){ moveBuyingScreen(); }       // 구매하기 화면으로 이동
+button3.click(){ moveSellingItemScreen(); }  // 판매중 화면으로 이동
+button4.click(){ moveItemCheckScreen(); }    // 내 아이템 화면으로 이동
 ```
 #### Flowchart
-![AuctionScreen]()
+![AuctionScreen](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/AuctionScreen.png)
 
 ### [BuyingScreen](./Docs#BuyingScreen)
 #### Sudocode
@@ -234,7 +234,7 @@ button1.click(){ buy(); }                       // 구매하기
 button2.click(){ moveBack(); }                  // 취소하기
 ```
 #### Flowchart
-![BuyingScreen]()
+![BuyingScreen](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/BuyingScreen.png)
 
 
 ### [SellingItemScreen](./Docs#SellingItemScreen)
@@ -248,7 +248,7 @@ button2.click(){ moveBuyingScreen(); }        // 삭제하기 화면으로 이�
 button3.click(){ moveSellingItemScreen(); }   // 수정하기 화면으로 이동
 ```
 #### Flowchart
-![SellingScreen]()
+![SellingScreen](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/SellingScreen.png)
 
 
 ### [DeleteScreen](./Docs#DeleteScreen)
@@ -259,7 +259,7 @@ button1.click(){ delete(); }                    // 삭제하기
 button2.click(){ moveBack(); }                  // 취소하기
 ```
 #### Flowchart
-![DeleteScreen]()
+![DeleteScreen](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/DeleteScreen.png)
 
 
 ### [FixScreen](./Docs#FixScreen)
@@ -271,7 +271,7 @@ button1.click(){ fix(); }                       // 수정하기
 button2.click(){ moveBack(); }                  // 취소하기
 ```
 #### Flowchart
-![FixScreen]()
+![FixScreen](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/FixScreen.png)
 
 
 ### [ItemCheckScreen](./Docs#ItemCheckScreen)
@@ -284,7 +284,7 @@ button1.click(){ moveBack(); }                    // 뒤로가기
 button2.click(){ moveSellingScreen(); }           // 판매하기 화면으로 이동
 ```
 #### Flowchart
-![ItemCheckScreen]()
+![ItemCheckScreen](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/ItemCheckScreen.png)
 
 
 ### [SellingScreen](./Docs#SellingScreen)
@@ -296,4 +296,4 @@ button1.click(){ sell(); }                      // 판매하기
 button2.click(){ moveBack(); }                  // 취소하기
 ```
 #### Flowchart
-![SellingScreen]()
+![SellingScreen](https://github.com/ponopono0322/TeamAuction/blob/master/design/algo/SellingScreen.png)
