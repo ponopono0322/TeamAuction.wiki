@@ -1,3 +1,25 @@
+# *HOW TO READ..*
+## 분류(클래스만 정의된 파일(Class)/상호작용형 파일(Function)
+### [파일이름]() *해당 파일 소스코드 링크입니다*
+* 정의
+
+  `사용 이유에 대해 기술합니다`
+
+* 선언
+
+  [`생성자`]() *해당 파일의 소스코드 선언 라인으로 이동합니다*
+
+* 변수
+```
+// 사용된 변수들을 기술합니다
+```
+
+* 메소드
+```
+// 파일 내부에 정의된 함수들이 나열됩니다
+// 각각의 함수명마다 선언 위치(라인) 링크로 연결됩니다
+```
+
 ## Class
 ### [GameAccountInfo](https://github.com/ponopono0322/TeamAuction/blob/master/app/src/main/java/com/example/teamauction/GameAccountInfo.java)
 * 정의
