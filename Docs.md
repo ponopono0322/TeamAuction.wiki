@@ -754,7 +754,6 @@ public void onResponse(String response) { // code... }
 ### [MyGameList](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/MyGameList.php)
 ### [Register](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/Register.php)
 ### [SInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/SInfo.php)
-### [SellInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/SellInfo.php)
 ### [SellItemInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/SellItemInfo.php)
 ### [Trade](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/Trade.php)
 ### [UserInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/UserInfo.php)
