@@ -738,20 +738,30 @@ public void onResponse(String response) { // code... }
 ```
 
 ## Php
-
+### [Buy](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/Buy.php)
 ### [BuyItemInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/BuyItemInfo.php)
 ### [CharacterList](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/CharacterList.php)
 ### [CostInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/CostInfo.php)
+### [Del](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/Del.php)
+### [DelCostInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/DelCostInfo.php)
+### [Delete](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/Delete.php)
+### [FixItemInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/FixItemInfo.php)
 ### [GameAuction](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/GameAuction.php)
 ### [GameList](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/GameList.php)
-### [gamelogin](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/gamelogin.php)
 ### [Login](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/Login.php)
 ### [Money](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/Money.php)
 ### [MyGameAndCharacter](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/MyGameAndCharacter.php)
 ### [MyGameList](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/MyGameList.php)
 ### [Register](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/Register.php)
 ### [SInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/SInfo.php)
+### [SellInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/SellInfo.php)
+### [SellItemInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/SellItemInfo.php)
+### [Trade](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/Trade.php)
+### [UserInfo](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/UserInfo.php)
 ### [UserValidate](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/UserValidate.php)
+### [fix](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/fix.php)
+### [gamelogin](https://github.com/ponopono0322/TeamAuction/blob/master/design/php/gamelogin.php)
+
 
 
 
