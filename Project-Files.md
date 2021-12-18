@@ -166,41 +166,71 @@
 ## Php Files
 파일 이름을 누르면 해당 파일의 코드로 넘어갑니다
 
-### 1. [BuyItemInfo](./Docs#BuyItemInfo)
+### 1. [Buy](./Docs#Buy)
+  `구매하기 php`
+
+### 2. [BuyItemInfo](./Docs#BuyItemInfo)
   `구입시 아이템 정보를 가져오는 php`
 
-### 2. [CharacterList](./Docs#CharacterList)
+### 3. [CharacterList](./Docs#CharacterList)
   `게임 로그인 후 캐릭터 정보를 가져오는 php`
 
-### 3. [CostInfo](./Docs#CostInfo)
+### 4. [CostInfo](./Docs#CostInfo)
   `아이템 가격 정보를 가져오는 php`
 
-### 4. [GameAuction](./Docs#GameAuction)
+### 5. [Del](./Docs#Del)
+  `삭제할 아이템 정보를 받아오는 php`
+
+### 6. [DelCostInfo](/Docs#DelCostInfo)
+  `삭제하려는 아이템 창에서 데이터 가져오는 php`
+
+### 7. [Delete](/Docs#Delete)
+  `아이템 판매를 삭제하는 php`
+
+### 8. [FixItemInfo](/Docs#FixItemInfo)
+  ``
+
+### 9. [GameAuction](./Docs#GameAuction)
   `현재 경매장 정보를 가져오는 php`
 
-### 5. [GameList](./Docs#GameList)
+### 10. [GameList](./Docs#GameList)
   `게임 목록 정보를 가져오는 php`
 
-### 6. [gamelogin](./Docs#gamelogin)
-  `게임 로그인 정보를 가져오는 php`
-
-### 7. [Login](./Docs#Login)
+### 11. [Login](./Docs#Login)
   `계정 로그인 정보를 가져오는 php`
 
-### 8. [Money](./Docs#Money)
+### 12. [Money](./Docs#Money)
   `보유 잔액 정보를 가져오는 php`
 
-### 9. [MyGameAndCharacter](./Docs#MyGameAndCharacter)
+### 13. [MyGameAndCharacter](./Docs#MyGameAndCharacter)
   `캐릭터 선택정보를 계정 db에 등록하는 php`
 
-### 10. [MyGameList](./Docs#MyGameList)
+### 14. [MyGameList](./Docs#MyGameList)
   `계정 연동된 정보를 가져오는 php`
 
-### 11. [Register](./Docs#Register)
+### 15. [Register](./Docs#Register)
   `계정 등록을 수행하는 php`
 
-### 12. [SInfo](./Docs#SInfo)
+### 16. [SInfo](./Docs#SInfo)
   `판매 아이템 정보를 가져오는 php`
 
-### 13. [UserValidate](./Docs#UserValidate)
+### 17. [SellInfo](./Docs#SellInfo)
+  ``
+
+### 18. [SellItemInfo](./Docs#SellItemInfo)
+  ``
+
+### 19. [Trade](./Docs#Trade)
+  ``
+
+### 20. [UserInfo](./Docs#UserInfo)
+  ``
+
+### 21. [UserValidate](./Docs#UserValidate)
   `아이디 중복검사를 수행하는 php`
+
+### 22. [fix](./Docs#fix)
+  ``
+
+### 23. [gamelogin](./Docs#gamelogin)
+  `게임 로그인 정보를 가져오는 php`
