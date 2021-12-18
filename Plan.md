@@ -23,6 +23,16 @@
 |13|![아이템구입](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639764356.png)|해당 화면에서는 경매장에 등록된 아이템을 구입하는 화면입니다.<br>경매장 데이터베이스에서 선택된 항목의 정보를 가져와 사용자에게 보여줍니다.<br>사용자는 구입을 취소하고 경매장 메인화면으로 돌아갈 수 있습니다.|14|![아이템삭제](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639780109.png)|해당 화면에서는 경매장에 등록된 나의 아이템을 삭제하는 화면입니다.<br>*내경매장목록*에서 나온 항목 중 사용자가 삭제버튼을 눌렀을 때 보여지는 화면입니다.<br>사용자는 선택한 항목을 삭제 또는 취소하고 메인화면으로 돌아갈 수 있습니다.|
 |15|![아이템수정](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639780117.png)|해당 화면에서는 경매장에 등록된 나의 아이템 중 수정버튼을 눌렀을 때 나오는 화면입니다.<br> 수정할 부분을 사용자가 입력하고 데이터베이스에 정보를 전달할 수 있습니다.|16|![아이템판매](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639780133.png)|해당 화면에서는 *내 아이템*에서 사용자가 아이템 판매를 클릭했을 때 나오는 화면입니다.<br>사용자는 팔고자 하는 아이템의 가격과 수량을 입력하고 등록할 수 있습니다.|
 
+### *구매하기 과정*
+|아이템 선택|아이템 구입화면|아이템 구입성공 후 화면|
+|:------:|:---------:|:----------------:|
+|![아이템선택](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639811995.png)|![아이템구입화면](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639812094.png)|![아이템구입성공](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639812009.png)|
+
+### *삭제하기 과정*
+|아이템 선택|아이템 삭제화면|아이템 삭제성공 후 화면|
+|:------:|:---------:|:----------------:|
+|![아이템선택](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639812102.png)|![아이템삭제화면](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639812108.png)|![아이템삭제성공](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639812110.png)|
+
 ## Project Algorithm
 ### [MainStartActivity](./Docs#MainStartActivity)
 #### Sudocode
