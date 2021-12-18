@@ -33,6 +33,17 @@
 |:------:|:---------:|:----------------:|
 |![아이템선택](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639812102.png)|![아이템삭제화면](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639812108.png)|![아이템삭제성공](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639812110.png)|
 
+### *등록하기 과정*
+|아이템 선택|아이템 등록화면|아이템 등록성공 후 화면|
+|:------:|:---------:|:----------------:|
+|![아이템선택](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639814300.png)|![아이템등록화면](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639814328.png)|![아이템등록성공](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639814334.png)|
+
+### *수정하기 과정*
+|아이템 선택|아이템 수정화면|아이템 수정성공 후 화면|
+|:------:|:---------:|:----------------:|
+|![아이템선택](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639814349.png)|![아이템수정화면](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639814358.png)|![아이템수정성공](https://github.com/ponopono0322/TeamAuction/blob/master/design/guide/Screenshot_1639814361.png)|
+
+
 ## Project Algorithm
 ### [MainStartActivity](./Docs#MainStartActivity)
 #### Sudocode
