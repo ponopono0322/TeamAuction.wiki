@@ -188,7 +188,7 @@
   `아이템 판매를 삭제하는 php`
 
 ### 8. [FixItemInfo](/Docs#FixItemInfo)
-  ``
+  `수정할 아이템 이름, 가격에 대한 정보를 출력하는 php`
 
 ### 9. [GameAuction](./Docs#GameAuction)
   `현재 경매장 정보를 가져오는 php`
@@ -214,23 +214,20 @@
 ### 16. [SInfo](./Docs#SInfo)
   `판매 아이템 정보를 가져오는 php`
 
-### 17. [SellInfo](./Docs#SellInfo)
-  ``
+### 17. [SellItemInfo](./Docs#SellItemInfo)
+  `판매하려는 아이템 이름, 정보를 출력하는 php`
 
-### 18. [SellItemInfo](./Docs#SellItemInfo)
-  ``
+### 18. [Trade](./Docs#Trade)
+  `판매 정보를 넘겨주는 php`
 
-### 19. [Trade](./Docs#Trade)
-  ``
+### 19. [UserInfo](./Docs#UserInfo)
+  `내 아이템 정보를 리스트뷰에 띄워주는 php`
 
-### 20. [UserInfo](./Docs#UserInfo)
-  ``
-
-### 21. [UserValidate](./Docs#UserValidate)
+### 20. [UserValidate](./Docs#UserValidate)
   `아이디 중복검사를 수행하는 php`
 
-### 22. [fix](./Docs#fix)
-  ``
+### 21. [fix](./Docs#fix)
+  `판매하고 있는 아이템 수정하는 php`
 
-### 23. [gamelogin](./Docs#gamelogin)
+### 22. [gamelogin](./Docs#gamelogin)
   `게임 로그인 정보를 가져오는 php`
